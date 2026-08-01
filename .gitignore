@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Audio files
+audio/
+
+# Video files
+videos/
+
+# Chunks folder
+chunks/
+
+# OR if you only want to ignore all_chunks.json
+chunks/all_chunks.json
