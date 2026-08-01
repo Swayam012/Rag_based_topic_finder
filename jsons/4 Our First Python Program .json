@@ -1,0 +1,1080 @@
+{
+    "lecture_number": 4,
+    "lecture_title": "4 Our First Python Program ",
+    "source_file": "4 Our First Python Program .mp3",
+    "language": "English",
+    "duration": 443.72167503,
+    "segments": [
+        {
+            "segment_id": 1,
+            "start": 0,
+            "end": 3.3,
+            "text": "Guys, welcome back to 100 days of code.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 2,
+            "start": 3.3,
+            "end": 9.4,
+            "text": "In today's video, we will write our first python program.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 3,
+            "start": 9.4,
+            "end": 13.7,
+            "text": "Because this is going to be a python program in which we will understand each line.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 4,
+            "start": 13.7,
+            "end": 17.1,
+            "text": "We will have full understanding of what is happening in our python program.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 5,
+            "start": 17.1,
+            "end": 19.699999,
+            "text": "And we are going to write it from scratch.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 6,
+            "start": 19.699999,
+            "end": 23.8,
+            "text": "In our upcoming videos, we will write very dangerous python programs from scratch.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 7,
+            "start": 23.8,
+            "end": 25.599998,
+            "text": "But this is going to be our first program.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 8,
+            "start": 25.599998,
+            "end": 28.199999,
+            "text": "Let's go to the computer screen and let's get started.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 9,
+            "start": 30,
+            "end": 42.84,
+            "text": "so I have come to my day 4 in Apple and today we are going to write our first program now",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 10,
+            "start": 42.84,
+            "end": 48.239998,
+            "text": "we have written our first program in fact we have written many programs but this is",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 11,
+            "start": 48.239998,
+            "end": 52.32,
+            "text": "going to be the program which character by character word by word I am going to write",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 12,
+            "start": 52.32,
+            "end": 57.88,
+            "text": "from scratch so its feeling is different so what you guys do first is that write print",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 13,
+            "start": 57.88,
+            "end": 61.079998,
+            "text": "Now, let me tell you what is print in Python programming.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 14,
+            "start": 61.079998,
+            "end": 62.579998,
+            "text": "Print is a function.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 15,
+            "start": 62.579998,
+            "end": 63.579998,
+            "text": "What is a function?",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 16,
+            "start": 63.579998,
+            "end": 66.88,
+            "text": "A function is basically used to perform some task.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 17,
+            "start": 66.88,
+            "end": 69.88,
+            "text": "Print is a function to invoke any function.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 18,
+            "start": 69.88,
+            "end": 73.88,
+            "text": "We use this parenthesis in this way.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 19,
+            "start": 73.88,
+            "end": 77.88,
+            "text": "As you can see that after writing p-r-i-n-t,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 20,
+            "start": 77.88,
+            "end": 82.38,
+            "text": "I opened a parenthesis here and after that I can close it in this way.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 21,
+            "start": 82.38,
+            "end": 85.38,
+            "text": "And whatever I write in it, I will get it printed.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 22,
+            "start": 85.38,
+            "end": 88.619995,
+            "text": "Suppose I write 7 here, then I will get 7 printed here.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 23,
+            "start": 88.619995,
+            "end": 90.32,
+            "text": "But you know what we will do?",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 24,
+            "start": 90.32,
+            "end": 91.68,
+            "text": "We will write hello world.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 25,
+            "start": 91.68,
+            "end": 93.64,
+            "text": "And you must have heard hello world that",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 26,
+            "start": 93.64,
+            "end": 96.52,
+            "text": "in Python programming or any programming language,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 27,
+            "start": 96.52,
+            "end": 98.32,
+            "text": "when any code is written,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 28,
+            "start": 98.32,
+            "end": 101.78,
+            "text": "then the first program that is written is of hello world.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 29,
+            "start": 101.78,
+            "end": 103.079994,
+            "text": "Now you guys see here,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 30,
+            "start": 103.079994,
+            "end": 104.979996,
+            "text": "as soon as I wrote print hello world,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 31,
+            "start": 104.979996,
+            "end": 117.50816,
+            "text": "a red color line came up here What is this Invalid syntax Let run it and see What is this From the initial error Yes with initial error You will learn only when you get beaten So here you see I wrote print hello word",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 32,
+            "start": 117.50816,
+            "end": 119.088165,
+            "text": "I got an error.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 33,
+            "start": 119.088165,
+            "end": 120.50816,
+            "text": "Do you know why this error came?",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 34,
+            "start": 120.50816,
+            "end": 122.96816,
+            "text": "When you use print in Python,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 35,
+            "start": 122.96816,
+            "end": 126.588165,
+            "text": "then you have to give it a valid object.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 36,
+            "start": 126.588165,
+            "end": 129.12816,
+            "text": "Hello word is not a valid object in the eyes of Python.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 37,
+            "start": 129.12816,
+            "end": 132.08817,
+            "text": "Python says that I don't know what hello word is.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 38,
+            "start": 132.08817,
+            "end": 135.66817,
+            "text": "Yes, but if you enclose that thing in a double quote,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 39,
+            "start": 135.66817,
+            "end": 138.90816,
+            "text": "So Python programming knows that you are talking about a string.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 40,
+            "start": 138.90816,
+            "end": 141.16817,
+            "text": "Hello word is a string and let's run it and see.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 41,
+            "start": 141.16817,
+            "end": 143.46817,
+            "text": "And we have written our first program.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 42,
+            "start": 143.46817,
+            "end": 145.36816,
+            "text": "We are getting to see hello word.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 43,
+            "start": 145.36816,
+            "end": 146.56816,
+            "text": "Here you are seeing the output.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 44,
+            "start": 146.56816,
+            "end": 148.16817,
+            "text": "We are getting to see hello word.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 45,
+            "start": 148.16817,
+            "end": 149.06816,
+            "text": "Clap your hands.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 46,
+            "start": 149.06816,
+            "end": 149.76816,
+            "text": "Congratulations.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 47,
+            "start": 149.76816,
+            "end": 151.46817,
+            "text": "Write it in the comments for yourself and for me.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 48,
+            "start": 151.46817,
+            "end": 155.86816,
+            "text": "This is the first program that we have written character by character.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 49,
+            "start": 155.86816,
+            "end": 156.86816,
+            "text": "Very good.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 50,
+            "start": 156.86816,
+            "end": 158.36816,
+            "text": "So far so good.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 51,
+            "start": 158.36816,
+            "end": 162.76816,
+            "text": "If I write PRINT here and then I write 5 and then run it.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 52,
+            "start": 162.76816,
+            "end": 165.36816,
+            "text": "So first of all, I will get to write hello word.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 53,
+            "start": 165.36816,
+            "end": 167.36816,
+            "text": "then you will get 5",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 54,
+            "start": 167.36816,
+            "end": 169.36816,
+            "text": "we run python in terminal",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 55,
+            "start": 169.36816,
+            "end": 171.36816,
+            "text": "we saw that when in terminal",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 56,
+            "start": 171.36816,
+            "end": 173.36816,
+            "text": "I write python 3",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 57,
+            "start": 173.36816,
+            "end": 175.36816,
+            "text": "and then print",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 58,
+            "start": 175.36816,
+            "end": 177.36816,
+            "text": "hello world",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 59,
+            "start": 177.36816,
+            "end": 179.36816,
+            "text": "then I am getting everything",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 60,
+            "start": 179.36816,
+            "end": 181.36816,
+            "text": "manually by typing",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 61,
+            "start": 181.36816,
+            "end": 183.36816,
+            "text": "I have to do everything manually",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 62,
+            "start": 183.36816,
+            "end": 185.36816,
+            "text": "you see first I typed hello world",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 63,
+            "start": 185.36816,
+            "end": 187.36816,
+            "text": "then",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 64,
+            "start": 187.36816,
+            "end": 189.36816,
+            "text": "I typed print 5",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 65,
+            "start": 189.36816,
+            "end": 191.36816,
+            "text": "so will I type everything one by one",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 66,
+            "start": 191.36816,
+            "end": 193.36816,
+            "text": "no I don't need to type",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 67,
+            "start": 193.36816,
+            "end": 198.36816,
+            "text": "I can make a script, so I made this script which is main.py",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 68,
+            "start": 198.36816,
+            "end": 202.36816,
+            "text": "script means line by line execution of our code",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 69,
+            "start": 202.36816,
+            "end": 204.36816,
+            "text": "if I have written hello word first then I will get to see that",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 70,
+            "start": 204.36816,
+            "end": 207.36816,
+            "text": "after that print 5 means it will execute",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 71,
+            "start": 207.36816,
+            "end": 211.36816,
+            "text": "and as I assume here print by",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 72,
+            "start": 211.36816,
+            "end": 214.36816,
+            "text": "I will write like this and after that I will run",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 73,
+            "start": 214.36816,
+            "end": 226.93633,
+            "text": "then I will get to see hello word first then 5 then by because the script is executing line by line Now how is print written We don have to go into its implementation If you want to know what are the other uses of print",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 74,
+            "start": 226.93633,
+            "end": 228.93633,
+            "text": "then you see, it is telling you here.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 75,
+            "start": 228.93633,
+            "end": 230.93633,
+            "text": "As soon as I took my mouse here,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 76,
+            "start": 230.93633,
+            "end": 232.93633,
+            "text": "it is telling me to give values here.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 77,
+            "start": 232.93633,
+            "end": 233.93633,
+            "text": "It will be an object.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 78,
+            "start": 233.93633,
+            "end": 235.93633,
+            "text": "You can also give multiple values by putting comma.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 79,
+            "start": 235.93633,
+            "end": 236.93633,
+            "text": "Something like this.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 80,
+            "start": 236.93633,
+            "end": 238.93633,
+            "text": "Like, I did hello world comma seven.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 81,
+            "start": 238.93633,
+            "end": 239.93633,
+            "text": "So, you see, hello world.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 82,
+            "start": 239.93633,
+            "end": 241.93633,
+            "text": "And after that, after one space, seven came.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 83,
+            "start": 241.93633,
+            "end": 243.93633,
+            "text": "Then the next statement was executed.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 84,
+            "start": 243.93633,
+            "end": 244.93633,
+            "text": "Then the next was executed.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 85,
+            "start": 244.93633,
+            "end": 247.93633,
+            "text": "and line by line our script will be executed",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 86,
+            "start": 247.93633,
+            "end": 251.93633,
+            "text": "can we print only with the help of python programming language",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 87,
+            "start": 251.93633,
+            "end": 254.93633,
+            "text": "no we can't print only we can do a lot of things",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 88,
+            "start": 254.93633,
+            "end": 257.93634,
+            "text": "and this is the specialty of this course",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 89,
+            "start": 257.93634,
+            "end": 259.93634,
+            "text": "it will tell you what we will do",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 90,
+            "start": 259.93634,
+            "end": 262.93634,
+            "text": "but we are starting our first python program",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 91,
+            "start": 262.93634,
+            "end": 264.93634,
+            "text": "we are understanding the things what is script",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 92,
+            "start": 264.93634,
+            "end": 267.93634,
+            "text": "and when we execute a command",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 93,
+            "start": 267.93634,
+            "end": 270.93634,
+            "text": "line by line we give it to python interpreter",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 94,
+            "start": 270.93634,
+            "end": 272.93634,
+            "text": "anything in rappel",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 95,
+            "start": 272.93634,
+            "end": 275.75632,
+            "text": "it is called rappel when we write python3 here",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 96,
+            "start": 275.75632,
+            "end": 277.75632,
+            "text": "python3 is called rappel",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 97,
+            "start": 277.75632,
+            "end": 279.75632,
+            "text": "it is a read evaluate print loop",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 98,
+            "start": 279.75632,
+            "end": 281.75632,
+            "text": "I will give it 8 plus 9",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 99,
+            "start": 281.75632,
+            "end": 283.75632,
+            "text": "so it will write 17",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 100,
+            "start": 283.75632,
+            "end": 285.75632,
+            "text": "but after that I will have to write something else again",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 101,
+            "start": 285.75632,
+            "end": 287.75632,
+            "text": "I will get its output",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 102,
+            "start": 287.75632,
+            "end": 289.75632,
+            "text": "as I will keep writing things, I will get its output",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 103,
+            "start": 289.75632,
+            "end": 291.75632,
+            "text": "ideally we don't want to do this",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 104,
+            "start": 291.75632,
+            "end": 296.75632,
+            "text": "ideally we want to process the sequence of instructions from python",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 105,
+            "start": 296.75632,
+            "end": 298.75632,
+            "text": "we want to tell python that",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 106,
+            "start": 298.75632,
+            "end": 300.75632,
+            "text": "python do this work",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 107,
+            "start": 300.75632,
+            "end": 302.75632,
+            "text": "execute this first and then execute this",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 108,
+            "start": 302.75632,
+            "end": 309.75632,
+            "text": "then do this and assume that I bought 10 rupees kilo of okra and bought 5 kilos",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 109,
+            "start": 309.75632,
+            "end": 314.75632,
+            "text": "or assume that I bought 17 rupees kilo of okra and bought 13 kilos",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 110,
+            "start": 314.75632,
+            "end": 321.75632,
+            "text": "so I will say that python was 17 rupees kilo of okra and I bought 13 kilos",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 111,
+            "start": 321.75632,
+            "end": 325.75632,
+            "text": "so how much is it? python will tell you, you can do some computations like this in print",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 112,
+            "start": 325.75632,
+            "end": 337.90448,
+            "text": "for multiplication you have to put star don put x by mistake we have to put star the same And then plus and minus These are simple things So you try this",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 113,
+            "start": 337.90448,
+            "end": 339.90448,
+            "text": "But here, it costs Rs. 221.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 114,
+            "start": 339.90448,
+            "end": 341.90448,
+            "text": "From which I bought vegetables.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 115,
+            "start": 341.90448,
+            "end": 344.90448,
+            "text": "By then, computation also gives you something like this.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 116,
+            "start": 344.90448,
+            "end": 346.90448,
+            "text": "In the coming videos, we are going to learn more things.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 117,
+            "start": 346.90448,
+            "end": 348.90448,
+            "text": "You stay in this course.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 118,
+            "start": 348.90448,
+            "end": 349.90448,
+            "text": "I want to tell you that",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 119,
+            "start": 349.90448,
+            "end": 351.90448,
+            "text": "this course is not for whom.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 120,
+            "start": 351.90448,
+            "end": 353.90448,
+            "text": "If you can't be daily consistent,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 121,
+            "start": 353.90448,
+            "end": 356.90448,
+            "text": "or you want to do things in a shortcut,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 122,
+            "start": 356.90448,
+            "end": 358.08447,
+            "text": "then this course is not for you.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 123,
+            "start": 358.1645,
+            "end": 360.5045,
+            "text": "Because this course demands consistency.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 124,
+            "start": 360.90448,
+            "end": 364.06448,
+            "text": "It demands that you practice as you are watching the videos.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 125,
+            "start": 364.3845,
+            "end": 365.42447,
+            "text": "And after giving your time,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 126,
+            "start": 365.64447,
+            "end": 368.56448,
+            "text": "come out every day and complete the 100 days of code challenge.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 127,
+            "start": 369.24448,
+            "end": 370.7245,
+            "text": "You have to go to 100 days.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 128,
+            "start": 370.7245,
+            "end": 372.92447,
+            "text": "You have to give your attendance in the comments below.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 129,
+            "start": 373.1645,
+            "end": 373.74448,
+            "text": "I am present.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 130,
+            "start": 373.86447,
+            "end": 375.0445,
+            "text": "I will see every comment.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 131,
+            "start": 375.18448,
+            "end": 376.76447,
+            "text": "If you want to learn in a very short time,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 132,
+            "start": 377.7245,
+            "end": 378.58447,
+            "text": "and learn very quickly,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 133,
+            "start": 378.74448,
+            "end": 379.40448,
+            "text": "and learn without practicing,",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 134,
+            "start": 380.02448,
+            "end": 381.06448,
+            "text": "then this course is not for you.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 135,
+            "start": 381.2845,
+            "end": 382.70447,
+            "text": "Because it demands practice.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 136,
+            "start": 383.2845,
+            "end": 384.68448,
+            "text": "There is no elevator to success.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 137,
+            "start": 384.68448,
+            "end": 386.68448,
+            "text": "you have to take stairs for success",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 138,
+            "start": 386.68448,
+            "end": 388.68448,
+            "text": "and these are the stairs",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 139,
+            "start": 388.68448,
+            "end": 391.68448,
+            "text": "and you have to climb these stairs with me for 100 days",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 140,
+            "start": 391.68448,
+            "end": 394.68448,
+            "text": "and trust me it will be worth it at the end",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 141,
+            "start": 394.68448,
+            "end": 397.68448,
+            "text": "I will tell you the things from my years of experience",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 142,
+            "start": 397.68448,
+            "end": 399.68448,
+            "text": "which took me a lot of time to learn",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 143,
+            "start": 399.68448,
+            "end": 402.68448,
+            "text": "and in the coming videos we will actually do coding",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 144,
+            "start": 402.68448,
+            "end": 405.68448,
+            "text": "we will write a lot of code over the next few videos",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 145,
+            "start": 405.68448,
+            "end": 408.68448,
+            "text": "and in fact over the next a lot of videos",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 146,
+            "start": 408.68448,
+            "end": 411.68448,
+            "text": "because we are going to do this challenge for 100 days",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 147,
+            "start": 411.68448,
+            "end": 412.68448,
+            "text": "that's all for now guys",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 148,
+            "start": 412.68448,
+            "end": 416.68448,
+            "text": "If someone hasn't accessed the playlist, then do access it.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 149,
+            "start": 416.68448,
+            "end": 418.68448,
+            "text": "Bookmark it and save it.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 150,
+            "start": 418.68448,
+            "end": 419.68448,
+            "text": "That's it for now.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 151,
+            "start": 419.68448,
+            "end": 422.68448,
+            "text": "Thank you so much guys for watching this video.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 152,
+            "start": 422.68448,
+            "end": 425.68448,
+            "text": "And I will see you next time.",
+            "lecture_number": 4
+        },
+        {
+            "segment_id": 153,
+            "start": 442.68448,
+            "end": 443.30447,
+            "text": "you",
+            "lecture_number": 4
+        }
+    ]
+}

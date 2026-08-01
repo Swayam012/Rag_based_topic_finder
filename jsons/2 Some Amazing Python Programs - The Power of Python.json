@@ -1,0 +1,1206 @@
+{
+    "lecture_number": 2,
+    "lecture_title": "2 Some Amazing Python Programs - The Power of Python",
+    "source_file": "2 Some Amazing Python Programs - The Power of Python.mp3",
+    "language": "English",
+    "duration": 517.282483253,
+    "segments": [
+        {
+            "segment_id": 1,
+            "start": 0,
+            "end": 3,
+            "text": "Welcome back to 100 days of code",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 2,
+            "start": 3,
+            "end": 6,
+            "text": "Today I want to tell you a story",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 3,
+            "start": 6,
+            "end": 8,
+            "text": "When I was in 2nd year of college",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 4,
+            "start": 8,
+            "end": 10,
+            "text": "I knew very well about CC++",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 5,
+            "start": 10,
+            "end": 12,
+            "text": "I was doing coding",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 6,
+            "start": 12,
+            "end": 14,
+            "text": "I used to get coding and HTML",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 7,
+            "start": 14,
+            "end": 18,
+            "text": "But I was not able to work in any industry",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 8,
+            "start": 18,
+            "end": 21,
+            "text": "Maybe I was not getting any CC++ project",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 9,
+            "start": 21,
+            "end": 24,
+            "text": "Now I am not saying that CC++ is a bad programming language",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 10,
+            "start": 24,
+            "end": 28,
+            "text": "I made many conditional related programs with the help of CC++",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 11,
+            "start": 28,
+            "end": 35,
+            "text": "I did a lot of work, made a great calculator, but I was not working in the industry in any way.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 12,
+            "start": 35,
+            "end": 43,
+            "text": "When I was introduced to Python, I did web scrapping, made GUIs, made applications of Plast and did a lot of freelancing.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 13,
+            "start": 43,
+            "end": 48,
+            "text": "And I consider Python to be a language that actually told me the use of programming.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 14,
+            "start": 48,
+            "end": 55,
+            "text": "Why do we give so much value to programming in the industry and why is programming used so much in the industry?",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 15,
+            "start": 55,
+            "end": 59,
+            "text": "In today's video, I am going to show you some such programs",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 16,
+            "start": 59,
+            "end": 61,
+            "text": "Which you will enjoy watching",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 17,
+            "start": 61,
+            "end": 63,
+            "text": "You will also say that you enjoyed watching these programs",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 18,
+            "start": 63,
+            "end": 65,
+            "text": "Because after watching those programs",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 19,
+            "start": 65,
+            "end": 67,
+            "text": "You will understand the actual use",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 20,
+            "start": 67,
+            "end": 68,
+            "text": "What is programming?",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 21,
+            "start": 68,
+            "end": 70,
+            "text": "Why is programming used?",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 22,
+            "start": 70,
+            "end": 72,
+            "text": "I will tell you 5 programs today",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 23,
+            "start": 72,
+            "end": 75,
+            "text": "And you will also enjoy watching those 5 programs",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 24,
+            "start": 75,
+            "end": 77,
+            "text": "Some of them are very amazing games",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 25,
+            "start": 77,
+            "end": 79,
+            "text": "There is a Jarvis Virtual Assistant",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 26,
+            "start": 79,
+            "end": 81,
+            "text": "Which runs at the foot of your map",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 27,
+            "start": 81,
+            "end": 84,
+            "text": "It shows you what you say and what commands you give",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 28,
+            "start": 84,
+            "end": 87.54,
+            "text": "The main purpose of making this course of 100 days of code is that",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 29,
+            "start": 87.54,
+            "end": 89.7,
+            "text": "There are a lot of new things in python",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 30,
+            "start": 89.7,
+            "end": 92.94,
+            "text": "There are a lot of new approaches that I want to tell you",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 31,
+            "start": 92.94,
+            "end": 96.12,
+            "text": "And this brand new course will touch all those things",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 32,
+            "start": 96.12,
+            "end": 98.62,
+            "text": "For example, Valorous operator came in python",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 33,
+            "start": 98.62,
+            "end": 100.12,
+            "text": "There are many more additions",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 34,
+            "start": 100.12,
+            "end": 102.46,
+            "text": "There are easy ways to do things",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 35,
+            "start": 102.46,
+            "end": 105.58,
+            "text": "So we will cover all these things in this course",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 36,
+            "start": 105.58,
+            "end": 107.34,
+            "text": "I will teach you python so well",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 37,
+            "start": 107.34,
+            "end": 110.22,
+            "text": "The way a snake runs a snake on its path",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 38,
+            "start": 110.22,
+            "end": 113.96,
+            "text": "You can run python on your path while programming",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 39,
+            "start": 113.96,
+            "end": 115.96,
+            "text": "You can do whatever you want.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 40,
+            "start": 115.96,
+            "end": 119.28,
+            "text": "So let's go to the showcase and I will show you my programs.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 41,
+            "start": 119.28,
+            "end": 121.28,
+            "text": "Which I made with the help of python.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 42,
+            "start": 121.28,
+            "end": 122.28,
+            "text": "Let's get started.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 43,
+            "start": 131.31999,
+            "end": 135.95837,
+            "text": "So the first program I want to show you is Jarvis Virtual Assistant",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 44,
+            "start": 135.95837,
+            "end": 142.95837,
+            "text": "This program takes your commands and after taking your commands, it does some work.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 45,
+            "start": 142.95837,
+            "end": 147.95837,
+            "text": "Good morning, I am Jarvis sir. Please tell me how may I help you?",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 46,
+            "start": 147.95837,
+            "end": 149.95837,
+            "text": "Jarvis open Google.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 47,
+            "start": 149.95837,
+            "end": 153.95837,
+            "text": "Jarvis open YouTube.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 48,
+            "start": 154.35837,
+            "end": 159.01837,
+            "text": "As you can see, it has opened YouTube.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 49,
+            "start": 159.59837,
+            "end": 160.57837,
+            "text": "It's a very cool program.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 50,
+            "start": 160.73837,
+            "end": 163.17838,
+            "text": "You give it a command and it basically finishes the task.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 51,
+            "start": 164.65837,
+            "end": 171.27837,
+            "text": "After this, the next program I want to show you is our Love Calculator.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 52,
+            "start": 171.27837,
+            "end": 175.39838,
+            "text": "It's a very amazing calculator that tells how much love there is between two people.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 53,
+            "start": 176.41837,
+            "end": 181.23837,
+            "text": "Obviously, it won't tell you how much love there is between you and your partner.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 54,
+            "start": 181.89838,
+            "end": 183.61836,
+            "text": "You all know that.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 55,
+            "start": 183.61836,
+            "end": 187.61836,
+            "text": "but in a fun way we have made this program using a random module",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 56,
+            "start": 187.61836,
+            "end": 191.61836,
+            "text": "in which if we put two names then it will tell the love percentage",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 57,
+            "start": 191.61836,
+            "end": 193.61836,
+            "text": "that how much love is there between two people",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 58,
+            "start": 193.61836,
+            "end": 195.61836,
+            "text": "so let's try it out",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 59,
+            "start": 195.61836,
+            "end": 197.61836,
+            "text": "so I will put Harry in the name",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 60,
+            "start": 197.61836,
+            "end": 199.61836,
+            "text": "and I will put Payal in the partner name",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 61,
+            "start": 199.61836,
+            "end": 201.61836,
+            "text": "I will calculate 97%",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 62,
+            "start": 201.61836,
+            "end": 203.61836,
+            "text": "ok, great",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 63,
+            "start": 203.61836,
+            "end": 205.61836,
+            "text": "now if I write here",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 64,
+            "start": 205.61836,
+            "end": 208.61836,
+            "text": "let's say I write Sanskriti here",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 65,
+            "start": 208.61836,
+            "end": 212.61836,
+            "text": "so 0.3 here and write 3%",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 66,
+            "start": 212.61836,
+            "end": 214.61836,
+            "text": "I mean I should stay away from the girls named Sanskriti",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 67,
+            "start": 214.61836,
+            "end": 216.61836,
+            "text": "I should stay away from the boys named Harry",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 68,
+            "start": 216.61836,
+            "end": 220.61836,
+            "text": "so this is a very fun calculator",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 69,
+            "start": 220.61836,
+            "end": 222.61836,
+            "text": "I hope you will enjoy using it",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 70,
+            "start": 222.61836,
+            "end": 224.61836,
+            "text": "the next program I am going to show you",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 71,
+            "start": 224.61836,
+            "end": 226.61836,
+            "text": "is a face recognition program",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 72,
+            "start": 226.61836,
+            "end": 228.61836,
+            "text": "which uses the hard cascade algorithm",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 73,
+            "start": 228.61836,
+            "end": 230.61836,
+            "text": "basically it tells in an image",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 74,
+            "start": 230.61836,
+            "end": 232.61836,
+            "text": "where is the face",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 75,
+            "start": 232.61836,
+            "end": 234.61836,
+            "text": "where is the face, this is a face detection algorithm",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 76,
+            "start": 234.61836,
+            "end": 236.61836,
+            "text": "so here you see in the face of Robert Downey Jr",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 77,
+            "start": 236.61836,
+            "end": 238.61836,
+            "text": "it will tell you",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 78,
+            "start": 238.61836,
+            "end": 240.61836,
+            "text": "where the actual face is hidden",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 79,
+            "start": 240.61836,
+            "end": 243.11836,
+            "text": "the picture will tell you where the face is hidden",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 80,
+            "start": 243.11836,
+            "end": 245.61836,
+            "text": "so I run it for 1.jpg file",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 81,
+            "start": 245.61836,
+            "end": 249.61836,
+            "text": "you can run it on your favorite file",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 82,
+            "start": 249.61836,
+            "end": 251.11836,
+            "text": "so see I run it here",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 83,
+            "start": 251.11836,
+            "end": 264.85675,
+            "text": "and after running it you see it has detected all the faces from this image so I can run it for different images it is not necessary that it will work for one image it is working for different images it was a very fun program",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 84,
+            "start": 264.85675,
+            "end": 266.85675,
+            "text": "it was fun to make",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 85,
+            "start": 266.85675,
+            "end": 268.85675,
+            "text": "next project is Flappy Bird game",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 86,
+            "start": 268.85675,
+            "end": 270.85675,
+            "text": "which may be someone",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 87,
+            "start": 270.85675,
+            "end": 273.85675,
+            "text": "may be someone who has not played this game",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 88,
+            "start": 273.85675,
+            "end": 275.85675,
+            "text": "it is a very good game",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 89,
+            "start": 275.85675,
+            "end": 277.85675,
+            "text": "we play a lot on our phones",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 90,
+            "start": 277.85675,
+            "end": 279.85675,
+            "text": "but here in your computer",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 91,
+            "start": 279.85675,
+            "end": 282.85675,
+            "text": "you can play a new game made by your hand",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 92,
+            "start": 282.85675,
+            "end": 284.85675,
+            "text": "you can play it, flappy bird",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 93,
+            "start": 284.85675,
+            "end": 286.85675,
+            "text": "I can play it now",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 94,
+            "start": 286.85675,
+            "end": 288.85675,
+            "text": "see here I am playing it",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 95,
+            "start": 288.85675,
+            "end": 290.85675,
+            "text": "and it will be fun to play",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 96,
+            "start": 290.85675,
+            "end": 292.85675,
+            "text": "you see here so",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 97,
+            "start": 292.85675,
+            "end": 294.85675,
+            "text": "last but not the least",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 98,
+            "start": 294.85675,
+            "end": 296.85675,
+            "text": "I have made many more projects",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 99,
+            "start": 296.85675,
+            "end": 298.85675,
+            "text": "but this is something I want to showcase",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 100,
+            "start": 298.85675,
+            "end": 300.85675,
+            "text": "how to make a snake game in python",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 101,
+            "start": 300.85675,
+            "end": 302.85675,
+            "text": "I will show you by playing this game",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 102,
+            "start": 302.85675,
+            "end": 304.85675,
+            "text": "as you can see",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 103,
+            "start": 304.85675,
+            "end": 306.85675,
+            "text": "our black snake and red food",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 104,
+            "start": 306.85675,
+            "end": 308.85675,
+            "text": "I know it can be done better",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 105,
+            "start": 308.85675,
+            "end": 310.85675,
+            "text": "by changing the images but",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 106,
+            "start": 310.85675,
+            "end": 314.85675,
+            "text": "I made a logic and see I am playing it",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 107,
+            "start": 315.75674,
+            "end": 318.85675,
+            "text": "I will break the high score of 90",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 108,
+            "start": 319.75674,
+            "end": 322.25674,
+            "text": "I can make a lot of scores, I will tell you guys",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 109,
+            "start": 322.25674,
+            "end": 325.25674,
+            "text": "I am a very dangerous hardcore gamer",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 110,
+            "start": 325.75674,
+            "end": 328.35675,
+            "text": "You can see here the score of 90 has been made",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 111,
+            "start": 328.35675,
+            "end": 330.25674,
+            "text": "I hope I don't get out",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 112,
+            "start": 330.25674,
+            "end": 331.45673,
+            "text": "No, I don't want to be out",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 113,
+            "start": 331.45673,
+            "end": 333.75674,
+            "text": "Yes, I made a score of 100",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 114,
+            "start": 334.05673,
+            "end": 337.65674,
+            "text": "It's fun, it's fun to play a game made by your hand",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 115,
+            "start": 337.65674,
+            "end": 339.95673,
+            "text": "There is something else, I just want to tell you",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 116,
+            "start": 339.95673,
+            "end": 345.45673,
+            "text": "So in the upcoming videos, I will tell you all about the things we are going to do.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 117,
+            "start": 345.45673,
+            "end": 347.95673,
+            "text": "And you will enjoy it a lot.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 118,
+            "start": 347.95673,
+            "end": 350.15674,
+            "text": "Because we will not make only these projects.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 119,
+            "start": 350.15674,
+            "end": 355.75674,
+            "text": "We will make many such projects in which we will be converting our ideas into reality.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 120,
+            "start": 355.75674,
+            "end": 358.75674,
+            "text": "Now I am going to give you all these codes.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 121,
+            "start": 358.75674,
+            "end": 363.95673,
+            "text": "I want you all to see that you run all these codes in your system.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 122,
+            "start": 363.95673,
+            "end": 366.75674,
+            "text": "Whether you are able to run or not, that is a different thing.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 123,
+            "start": 366.75674,
+            "end": 368.35675,
+            "text": "But run them.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 124,
+            "start": 368.35675,
+            "end": 374.43674,
+            "text": "all the modules i have imported, you guys install them by installing pip",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 125,
+            "start": 374.43674,
+            "end": 380.15674,
+            "text": "if not now then when we will go to the modules chapter, install pip and run it again if you are not able to run it",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 126,
+            "start": 380.15674,
+            "end": 394.2351,
+            "text": "i hope you guys will not have any problem in running it and if that is also there then we will gradually progress in this course you come back to this program and see what was the mistake I got no module error so can I fix it can I run it again",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 127,
+            "start": 394.2351,
+            "end": 397.0151,
+            "text": "it's not like you have to do everything in this video",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 128,
+            "start": 397.0151,
+            "end": 398.6351,
+            "text": "I hope you will enjoy",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 129,
+            "start": 398.6351,
+            "end": 401.5351,
+            "text": "keep these five programs with you",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 130,
+            "start": 401.5351,
+            "end": 402.99512,
+            "text": "and as we learn",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 131,
+            "start": 402.99512,
+            "end": 405.2951,
+            "text": "we will move forward in Python programming",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 132,
+            "start": 405.2951,
+            "end": 406.99512,
+            "text": "we will learn further",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 133,
+            "start": 406.99512,
+            "end": 409.4351,
+            "text": "you will do it more easily and well",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 134,
+            "start": 409.4351,
+            "end": 413.0351,
+            "text": "I am giving you all these programs here.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 135,
+            "start": 413.0351,
+            "end": 417.8351,
+            "text": "All five programs that I have shown you are present here.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 136,
+            "start": 417.8351,
+            "end": 422.4351,
+            "text": "You can run them on your machine and you will enjoy it a lot.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 137,
+            "start": 422.4351,
+            "end": 426.6351,
+            "text": "Some of them are using the Windows API, so it will run in Windows only.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 138,
+            "start": 426.6351,
+            "end": 428.6351,
+            "text": "Like Javis Virtual Assistant.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 139,
+            "start": 428.6351,
+            "end": 431.6351,
+            "text": "You can also do this in Mac or Linux.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 140,
+            "start": 431.6351,
+            "end": 435.2351,
+            "text": "But we will do this when we will move a little further in the course.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 141,
+            "start": 435.2351,
+            "end": 438.8351,
+            "text": "You will enjoy running all these programs.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 142,
+            "start": 438.8351,
+            "end": 441.6551,
+            "text": "But don't try to recreate them now.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 143,
+            "start": 441.7351,
+            "end": 443.2751,
+            "text": "Don't think that I have learned so much.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 144,
+            "start": 443.5151,
+            "end": 444.6151,
+            "text": "Now I will make them from scratch.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 145,
+            "start": 444.9151,
+            "end": 446.3151,
+            "text": "And change things in them.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 146,
+            "start": 446.5151,
+            "end": 447.4551,
+            "text": "If you do this.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 147,
+            "start": 447.5551,
+            "end": 448.9751,
+            "text": "Then you will get a little frustration.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 148,
+            "start": 449.1951,
+            "end": 450.49512,
+            "text": "Because the thing you don't know.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 149,
+            "start": 450.5951,
+            "end": 451.5551,
+            "text": "If you try to do that thing.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 150,
+            "start": 451.9151,
+            "end": 453.0351,
+            "text": "Then that's not a good idea.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 151,
+            "start": 453.3951,
+            "end": 454.5551,
+            "text": "So we will make all these things.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 152,
+            "start": 454.5551,
+            "end": 456.7751,
+            "text": "I will make more programs from these.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 153,
+            "start": 458.3151,
+            "end": 460.2751,
+            "text": "So you guys just give me some time.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 154,
+            "start": 460.6151,
+            "end": 462.4751,
+            "text": "Continue this 100 days of code journey.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 155,
+            "start": 463.5751,
+            "end": 464.7351,
+            "text": "And you guys will also enjoy it.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 156,
+            "start": 465.1951,
+            "end": 467.4151,
+            "text": "So you will get the link of this rappel in the description.",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 157,
+            "start": 467.4151,
+            "end": 469.4151,
+            "text": "you will get in the description",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 158,
+            "start": 469.4151,
+            "end": 471.4151,
+            "text": "and one more thing i want to say to you",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 159,
+            "start": 471.4151,
+            "end": 473.4151,
+            "text": "that is if you have not accessed",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 160,
+            "start": 473.4151,
+            "end": 475.4151,
+            "text": "python 100 days of god playlist",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 161,
+            "start": 475.4151,
+            "end": 477.4151,
+            "text": "then access it now",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 162,
+            "start": 477.4151,
+            "end": 479.4151,
+            "text": "because all the videos are going to be in this playlist",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 163,
+            "start": 479.4151,
+            "end": 481.4151,
+            "text": "and if you will not",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 164,
+            "start": 481.4151,
+            "end": 483.4151,
+            "text": "bookmark this playlist and save it",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 165,
+            "start": 483.4151,
+            "end": 485.4151,
+            "text": "then you may miss",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 166,
+            "start": 485.4151,
+            "end": 487.4151,
+            "text": "some days i don't want you to miss",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 167,
+            "start": 487.4151,
+            "end": 489.4151,
+            "text": "any day bookmark this playlist",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 168,
+            "start": 489.4151,
+            "end": 491.4151,
+            "text": "and in the coming days we will",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 169,
+            "start": 491.4151,
+            "end": 493.4151,
+            "text": "do a lot of things",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 170,
+            "start": 493.4151,
+            "end": 495.4151,
+            "text": "till then you take care of yourself",
+            "lecture_number": 2
+        },
+        {
+            "segment_id": 171,
+            "start": 495.4151,
+            "end": 498.7551,
+            "text": "and I will see you next time.",
+            "lecture_number": 2
+        }
+    ]
+}

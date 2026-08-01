@@ -1,0 +1,1486 @@
+{
+    "lecture_number": 1,
+    "lecture_title": "1 Introduction to Programming & Python",
+    "source_file": "1 Introduction to Programming & Python.mp3",
+    "language": "English",
+    "duration": 709.5410205,
+    "segments": [
+        {
+            "segment_id": 1,
+            "start": 0,
+            "end": 2,
+            "text": "Welcome to 100 days of code guys",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 2,
+            "start": 2,
+            "end": 7,
+            "text": "In 100 days of code we are going to learn python programming from zero to job ready",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 3,
+            "start": 7,
+            "end": 9,
+            "text": "If you have given 100 days here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 4,
+            "start": 9,
+            "end": 10,
+            "text": "Dedicated 100 days",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 5,
+            "start": 10,
+            "end": 13,
+            "text": "So I will tell you in a bite size lesson",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 6,
+            "start": 13,
+            "end": 17,
+            "text": "Python programming we will take it to the advanced of zero",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 7,
+            "start": 17,
+            "end": 20,
+            "text": "In the beginning you will think that how easy it is",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 8,
+            "start": 20,
+            "end": 21,
+            "text": "It is a play of children",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 9,
+            "start": 21,
+            "end": 24,
+            "text": "And after that such videos will go ahead",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 10,
+            "start": 24,
+            "end": 25,
+            "text": "And we will go to day 100",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 11,
+            "start": 25,
+            "end": 27,
+            "text": "We will raise the bar like anything",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 12,
+            "start": 27,
+            "end": 29,
+            "text": "We will work on complex projects",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 13,
+            "start": 29,
+            "end": 32.14,
+            "text": "we will be working on things that are used in industry",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 14,
+            "start": 32.14,
+            "end": 34.4,
+            "text": "so it will be very exciting and fun",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 15,
+            "start": 34.4,
+            "end": 37.2,
+            "text": "Python is a dynamically typed object oriented programming language",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 16,
+            "start": 37.2,
+            "end": 40.2,
+            "text": "which was created by Guido Van Rossum in 1991",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 17,
+            "start": 40.2,
+            "end": 43.7,
+            "text": "Guido Van Rossum was watching a show called Monty Python Circus on TV",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 18,
+            "start": 43.7,
+            "end": 45.5,
+            "text": "when he was working on this language",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 19,
+            "start": 45.5,
+            "end": 47.7,
+            "text": "and he thought why not I give it a name Python",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 20,
+            "start": 47.7,
+            "end": 49.8,
+            "text": "and since then his name is Python",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 21,
+            "start": 49.8,
+            "end": 53.1,
+            "text": "in this course we will do a lot of practice along with theory",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 22,
+            "start": 53.1,
+            "end": 55.4,
+            "text": "a lot of exercises and quizzes are going to come in it",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 23,
+            "start": 55.4,
+            "end": 58.4,
+            "text": "and we are waiting for a lot of challenges for you",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 24,
+            "start": 58.4,
+            "end": 65.02,
+            "text": "So that's why I will enter my computer and introduce you to the strange and innumerable nature of python.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 25,
+            "start": 65.02,
+            "end": 70.78,
+            "text": "So right now you like this video and subscribe and turn on the notifications so that you don't miss any day.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 26,
+            "start": 70.78,
+            "end": 75.34,
+            "text": "And keep getting notifications every day because it is very easy to get lost in the sea of youtube.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 27,
+            "start": 75.34,
+            "end": 79.08,
+            "text": "So you all have just accepted the 100 days of code challenge.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 28,
+            "start": 79.08,
+            "end": 82.4,
+            "text": "Write in the comment section below I accept the 100 days of code challenge.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 29,
+            "start": 82.4,
+            "end": 83.4,
+            "text": "Let's get started.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 30,
+            "start": 88.4,
+            "end": 95.02,
+            "text": "So I have come here in Google Chrome Browser",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 31,
+            "start": 95.02,
+            "end": 99.34,
+            "text": "And I will tell you how to download and install Python",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 32,
+            "start": 99.34,
+            "end": 102.96,
+            "text": "So as soon as you write Python, you will come to python.org",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 33,
+            "start": 102.96,
+            "end": 107.8,
+            "text": "And here according to your platform, you will get the latest download of Python",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 34,
+            "start": 107.8,
+            "end": 109.52,
+            "text": "As you can see I am in Mac OS",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 35,
+            "start": 109.52,
+            "end": 113.88,
+            "text": "So for Mac OS, Python 3.11 is giving me",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 36,
+            "start": 113.88,
+            "end": 115.12,
+            "text": "So I will download it",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 37,
+            "start": 115.12,
+            "end": 120.34,
+            "text": "you can download your favorite IDE, VS Code or anything you want",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 38,
+            "start": 120.34,
+            "end": 122.84,
+            "text": "to use it in your computer",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 39,
+            "start": 122.84,
+            "end": 125.26,
+            "text": "but I will use the Rapplet",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 40,
+            "start": 125.26,
+            "end": 128.88,
+            "text": "and you can use the Rapplet",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 41,
+            "start": 128.88,
+            "end": 130.88,
+            "text": "it is a collaborative browser-based IDE",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 42,
+            "start": 130.88,
+            "end": 135.3,
+            "text": "I am using it because I find it very easy to use",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 43,
+            "start": 135.3,
+            "end": 140.06,
+            "text": "and it is going to be very easy for me to give you code",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 44,
+            "start": 140.06,
+            "end": 143.78,
+            "text": "so here I will sign in with my Google account",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 45,
+            "start": 143.78,
+            "end": 146.78,
+            "text": "and after that I will be redirected to this screen",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 46,
+            "start": 146.78,
+            "end": 149.78,
+            "text": "so as you can see all my Rappels are here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 47,
+            "start": 149.78,
+            "end": 153.28,
+            "text": "Rapplet basically gives you an online way to write code",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 48,
+            "start": 153.28,
+            "end": 157.28,
+            "text": "if your computer is not fast or you have a problem",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 49,
+            "start": 157.28,
+            "end": 161.28,
+            "text": "compute wise means your computer lacks a lot",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 50,
+            "start": 161.28,
+            "end": 163.28,
+            "text": "then you just need a browser tab",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 51,
+            "start": 163.28,
+            "end": 165.28,
+            "text": "and you can follow with me",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 52,
+            "start": 165.28,
+            "end": 167.28,
+            "text": "and because I will use Rapplet",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 53,
+            "start": 167.28,
+            "end": 170.28,
+            "text": "it will be easy for you to follow me",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 54,
+            "start": 170.28,
+            "end": 183.42368,
+            "text": "so here I will go to my Rappels quickly I have already made some repls and I will scroll down and go to the Python02 job ready folder and this is our day 1 rappel",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 55,
+            "start": 183.42368,
+            "end": 186.42368,
+            "text": "so as you can see here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 56,
+            "start": 186.42368,
+            "end": 190.42368,
+            "text": "you can see my video in the floating pane",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 57,
+            "start": 190.42368,
+            "end": 193.42368,
+            "text": "and here will be our content",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 58,
+            "start": 193.42368,
+            "end": 195.42368,
+            "text": "and here we will write the code",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 59,
+            "start": 195.42368,
+            "end": 198.42368,
+            "text": "so I will keep the console here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 60,
+            "start": 198.42368,
+            "end": 203.22368,
+            "text": "and with that the code that I will show you",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 61,
+            "start": 203.22368,
+            "end": 204.42368,
+            "text": "I will close it here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 62,
+            "start": 204.42368,
+            "end": 205.62367,
+            "text": "I will write the code here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 63,
+            "start": 205.62367,
+            "end": 207.62367,
+            "text": "and the output of that code is going to come here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 64,
+            "start": 207.62367,
+            "end": 210.62367,
+            "text": "so I will quickly make a new file here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 65,
+            "start": 210.62367,
+            "end": 214.62367,
+            "text": "so I will click here and open main.py",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 66,
+            "start": 214.62367,
+            "end": 217.12367,
+            "text": "and I actually want to open main.py here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 67,
+            "start": 217.12367,
+            "end": 219.72368,
+            "text": "so you see how easy it is to use it",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 68,
+            "start": 219.72368,
+            "end": 221.12367,
+            "text": "here will be the tutorial",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 69,
+            "start": 221.12367,
+            "end": 222.62367,
+            "text": "here we will write the code",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 70,
+            "start": 222.62367,
+            "end": 224.62367,
+            "text": "output is going to be here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 71,
+            "start": 224.62367,
+            "end": 226.92368,
+            "text": "and here will be our video",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 72,
+            "start": 226.92368,
+            "end": 228.42368,
+            "text": "which you can watch.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 73,
+            "start": 228.42368,
+            "end": 230.42368,
+            "text": "I have put a demo video here.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 74,
+            "start": 230.42368,
+            "end": 234.42368,
+            "text": "You will get to see our day's video.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 75,
+            "start": 234.42368,
+            "end": 236.42368,
+            "text": "If you are thinking how I did this,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 76,
+            "start": 236.42368,
+            "end": 238.92368,
+            "text": "I will give you a link in the description.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 77,
+            "start": 238.92368,
+            "end": 240.92368,
+            "text": "You will get to know how to do this",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 78,
+            "start": 240.92368,
+            "end": 242.92368,
+            "text": "in case any teacher is watching this.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 79,
+            "start": 242.92368,
+            "end": 244.92368,
+            "text": "Now let's talk about Python quickly.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 80,
+            "start": 244.92368,
+            "end": 246.92368,
+            "text": "But before that,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 81,
+            "start": 246.92368,
+            "end": 248.92368,
+            "text": "I would like to talk about what is programming.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 82,
+            "start": 248.92368,
+            "end": 250.92368,
+            "text": "As you can see,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 83,
+            "start": 250.92368,
+            "end": 253.92368,
+            "text": "programming is a way for us to tell computers what to do.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 84,
+            "start": 253.92368,
+            "end": 256.92368,
+            "text": "We want to tell computers what to do.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 85,
+            "start": 256.92368,
+            "end": 258.92368,
+            "text": "and we do that with the help of programming",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 86,
+            "start": 258.92368,
+            "end": 260.92368,
+            "text": "if you have a calculator at home",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 87,
+            "start": 260.92368,
+            "end": 262.92368,
+            "text": "then the calculator is programmed",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 88,
+            "start": 262.92368,
+            "end": 264.92368,
+            "text": "in such a way that we can tell it",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 89,
+            "start": 264.92368,
+            "end": 266.92368,
+            "text": "how much is 5 plus 9",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 90,
+            "start": 266.92368,
+            "end": 268.92368,
+            "text": "now you will say 5 plus 9 is 14",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 91,
+            "start": 268.92368,
+            "end": 270.92368,
+            "text": "I know that so why should I use a calculator",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 92,
+            "start": 270.92368,
+            "end": 272.92368,
+            "text": "but how about",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 93,
+            "start": 272.92368,
+            "end": 274.92368,
+            "text": "2 3 4 5 3 4 5 3 multiply by 5 6",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 94,
+            "start": 274.92368,
+            "end": 276.92368,
+            "text": "4 5 6",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 95,
+            "start": 276.92368,
+            "end": 278.92368,
+            "text": "you can calculate it but not as fast",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 96,
+            "start": 278.92368,
+            "end": 280.92368,
+            "text": "as a computer can do",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 97,
+            "start": 280.92368,
+            "end": 282.92368,
+            "text": "so in this way a proper communication",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 98,
+            "start": 282.92368,
+            "end": 284.92368,
+            "text": "becomes very important with a computer",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 99,
+            "start": 284.92368,
+            "end": 286.92368,
+            "text": "we use programming language",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 100,
+            "start": 286.92368,
+            "end": 288.92368,
+            "text": "just like me and you are talking in Hindi",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 101,
+            "start": 288.92368,
+            "end": 290.92368,
+            "text": "you guys are talking in English with your friends",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 102,
+            "start": 290.92368,
+            "end": 292.92368,
+            "text": "or in Spanish",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 103,
+            "start": 292.92368,
+            "end": 294.92368,
+            "text": "or in any other language",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 104,
+            "start": 294.92368,
+            "end": 298.92368,
+            "text": "we use programming languages to talk with computer",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 105,
+            "start": 298.92368,
+            "end": 301.92368,
+            "text": "like Python, C, C++, Java",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 106,
+            "start": 301.92368,
+            "end": 303.92368,
+            "text": "and many other programming languages in market",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 107,
+            "start": 303.92368,
+            "end": 307.92368,
+            "text": "but this course is dedicated to Python",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 108,
+            "start": 307.92368,
+            "end": 309.92368,
+            "text": "because Python is very easy",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 109,
+            "start": 309.92368,
+            "end": 312.92368,
+            "text": "Python is easiest to learn programming language",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 110,
+            "start": 312.92368,
+            "end": 316.68365,
+            "text": "because when you learn python and then you start doing things",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 111,
+            "start": 316.68365,
+            "end": 318.92368,
+            "text": "then you enjoy a different level",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 112,
+            "start": 318.92368,
+            "end": 321.1637,
+            "text": "python is dynamically typed",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 113,
+            "start": 321.1637,
+            "end": 322.80368,
+            "text": "it is a general purpose programming language",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 114,
+            "start": 322.80368,
+            "end": 325.42368,
+            "text": "which supports object oriented paradigm",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 115,
+            "start": 325.42368,
+            "end": 327.60367,
+            "text": "and also supports functional approach",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 116,
+            "start": 327.60367,
+            "end": 329.32367,
+            "text": "if you don't know what are these two",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 117,
+            "start": 329.32367,
+            "end": 331.1637,
+            "text": "then we are going to learn in this course",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 118,
+            "start": 331.1637,
+            "end": 333.12366,
+            "text": "it is interpreted",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 119,
+            "start": 333.12366,
+            "end": 334.68365,
+            "text": "it is a high level programming language",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 120,
+            "start": 334.68365,
+            "end": 338.42368,
+            "text": "and Guido van Rossum started working on this in 1989",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 121,
+            "start": 338.42368,
+            "end": 342.92368,
+            "text": "many people ask when python was developed",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 122,
+            "start": 342.92368,
+            "end": 344.92368,
+            "text": "This was not a single day or a single year.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 123,
+            "start": 344.92368,
+            "end": 346.92368,
+            "text": "From 1989 to over the period of years,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 124,
+            "start": 346.92368,
+            "end": 348.92368,
+            "text": "Guido Van Rossum created it.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 125,
+            "start": 348.92368,
+            "end": 359.84735,
+            "text": "So in some places you will see 1991 In some places you will see 1992 You will also see 1989 But the truth is that it was created over the period of years starting from Python 89 What are the features of Python",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 126,
+            "start": 359.84735,
+            "end": 362.84735,
+            "text": "The first thing I will tell you is that it is simple",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 127,
+            "start": 362.84735,
+            "end": 364.84735,
+            "text": "It is the simplest programming language",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 128,
+            "start": 364.84735,
+            "end": 367.84735,
+            "text": "I think this is the best feature of Python",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 129,
+            "start": 367.84735,
+            "end": 369.84735,
+            "text": "And after that you can do anything with it",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 130,
+            "start": 369.84735,
+            "end": 372.84735,
+            "text": "The platform is independent",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 131,
+            "start": 372.84735,
+            "end": 379.84735,
+            "text": "And this means that if you write code in Windows, you can run it in Linux too",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 132,
+            "start": 379.84735,
+            "end": 383.96735,
+            "text": "And if you guys wrote code in Mac, then you can run it in Windows as well.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 133,
+            "start": 384.28735,
+            "end": 385.92734,
+            "text": "You can run it in any platform.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 134,
+            "start": 386.58734,
+            "end": 387.82736,
+            "text": "I am writing code in my browser.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 135,
+            "start": 388.62735,
+            "end": 390.66736,
+            "text": "There is no point in Mac because I am using a rapid platform.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 136,
+            "start": 391.42734,
+            "end": 396.08734,
+            "text": "But if I had written code in my Mac, then you guys could run it anywhere.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 137,
+            "start": 396.08734,
+            "end": 398.72736,
+            "text": "It would have been very easy for you guys.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 138,
+            "start": 399.12735,
+            "end": 400.32736,
+            "text": "Open source programming language.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 139,
+            "start": 400.42734,
+            "end": 404.08734,
+            "text": "The biggest thing is that you don't have to pay to use Python, which is amazing.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 140,
+            "start": 405.18735,
+            "end": 407.68735,
+            "text": "And Python provides very big library support.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 141,
+            "start": 407.68735,
+            "end": 410.78735,
+            "text": "So many people use this easy language",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 142,
+            "start": 410.78735,
+            "end": 412.30734,
+            "text": "because of which, what happens is",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 143,
+            "start": 412.30734,
+            "end": 415.28735,
+            "text": "that all the people are working on some project.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 144,
+            "start": 416.20734,
+            "end": 418.64734,
+            "text": "And the project of all those people,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 145,
+            "start": 419.02734,
+            "end": 420.76733,
+            "text": "the code written by them,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 146,
+            "start": 420.84735,
+            "end": 422.50735,
+            "text": "the hard work written by them,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 147,
+            "start": 422.76733,
+            "end": 424.40735,
+            "text": "maybe someone made something in one year",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 148,
+            "start": 424.40735,
+            "end": 426.06735,
+            "text": "and you get to use it in one minute.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 149,
+            "start": 426.86734,
+            "end": 427.66736,
+            "text": "This is very good.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 150,
+            "start": 428.20734,
+            "end": 429.80734,
+            "text": "If I talk from a learning point of view,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 151,
+            "start": 430.04736,
+            "end": 430.76733,
+            "text": "if I talk from an error point of view,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 152,
+            "start": 430.76733,
+            "end": 434.20734,
+            "text": "then I will say that maybe the error that you are getting today",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 153,
+            "start": 434.20734,
+            "end": 436.04736,
+            "text": "is that someone came 10 years ago",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 154,
+            "start": 436.04736,
+            "end": 437.08734,
+            "text": "and he broke it.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 155,
+            "start": 437.08734,
+            "end": 448.08734,
+            "text": "and put it on a website like Stack Overflow, it will be very easy for you to find the solution to that problem.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 156,
+            "start": 448.08734,
+            "end": 451.08734,
+            "text": "Python provides a very large library support.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 157,
+            "start": 451.08734,
+            "end": 455.08734,
+            "text": "Then it is very easy to integrate it with other programming languages,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 158,
+            "start": 455.08734,
+            "end": 459.08734,
+            "text": "like it can be linked very well with C language.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 159,
+            "start": 459.08734,
+            "end": 464.08734,
+            "text": "Then there are some applications of this that I have written here that you can work on database,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 160,
+            "start": 464.08734,
+            "end": 471.72736,
+            "text": "You can work on data science, machine learning, web applications, and you can make very serious complex applications with the help of database.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 161,
+            "start": 471.72736,
+            "end": 478.52734,
+            "text": "And to move your business forward, you can do many complex mathematical operations with the help of Python.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 162,
+            "start": 478.52734,
+            "end": 483.16736,
+            "text": "Now I am using Rapplet because it is very easy to share code.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 163,
+            "start": 483.16736,
+            "end": 486.16736,
+            "text": "It is very easy to install Python locally.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 164,
+            "start": 486.16736,
+            "end": 493.92734,
+            "text": "simply you can install it on any platform like any game",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 165,
+            "start": 493.92734,
+            "end": 499.36734,
+            "text": "and if you are in mac then the installation is as simple as you are seeing in your computer screen",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 166,
+            "start": 499.36734,
+            "end": 504.32733,
+            "text": "but if you are in windows then you must install python and remember one thing",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 167,
+            "start": 504.32733,
+            "end": 509.36734,
+            "text": "if you are installing it on your computer that you must check the path variable at python 3.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 168,
+            "start": 509.36734,
+            "end": 512.08734,
+            "text": "whatever version it is, there is an option called path",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 169,
+            "start": 512.08734,
+            "end": 520.8873,
+            "text": "then do check it out because if you don't check it out, then you may not be able to use python from the terminal",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 170,
+            "start": 520.8873,
+            "end": 542.711,
+            "text": "so if I open my terminal whether you are in windows or anywhere else and I write python here then it is written that python is not found so we have to solve this problem too if you are in linux or Mac like me then if you write Python you will get to see this error So if you write Python 3 then you will get to see Python rappel here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 171,
+            "start": 542.711,
+            "end": 549.331,
+            "text": "The full form of rappel is read evaluate print loop and here you can use Python as a calculator.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 172,
+            "start": 549.331,
+            "end": 552.511,
+            "text": "You can run commands like this.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 173,
+            "start": 552.511,
+            "end": 558.211,
+            "text": "If you don't know what print statement is, then you will be reading it over the period of days.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 174,
+            "start": 558.211,
+            "end": 561.911,
+            "text": "But I want to get you to digest things slowly, day by day.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 175,
+            "start": 561.911,
+            "end": 567.211,
+            "text": "So if you want to come out of Rappel, i.e. if you want to come out of this read evaluate print loop,",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 176,
+            "start": 567.211,
+            "end": 570.711,
+            "text": "then exit and you will come out.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 177,
+            "start": 570.711,
+            "end": 572.911,
+            "text": "But you know what I am going to do here?",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 178,
+            "start": 572.911,
+            "end": 575.711,
+            "text": "I am going to use Rapplet.",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 179,
+            "start": 575.711,
+            "end": 582.711,
+            "text": "and in the applet, whatever we make files and projects, it is called rappel",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 180,
+            "start": 582.711,
+            "end": 587.211,
+            "text": "and this rappel name came from here, read evaluate print loop which is of python",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 181,
+            "start": 587.211,
+            "end": 591.211,
+            "text": "or it is in many programming languages, from there this name is derived",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 182,
+            "start": 591.211,
+            "end": 595.211,
+            "text": "so if I write hello world here and then click on run",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 183,
+            "start": 595.211,
+            "end": 600.711,
+            "text": "so you see it is so easy to run it, I want to see its output here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 184,
+            "start": 600.711,
+            "end": 604.211,
+            "text": "and its output has come so far, hello world is here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 185,
+            "start": 604.211,
+            "end": 609.211,
+            "text": "if I press print 7 or 5 and run it",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 186,
+            "start": 609.211,
+            "end": 613.211,
+            "text": "then it will run and I will get to see 5 here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 187,
+            "start": 613.211,
+            "end": 616.211,
+            "text": "so basically what is happening here is that I am writing the code here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 188,
+            "start": 616.211,
+            "end": 619.211,
+            "text": "but the code is being executed on the replit servers",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 189,
+            "start": 619.211,
+            "end": 621.211,
+            "text": "and I am getting to see its output here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 190,
+            "start": 621.211,
+            "end": 623.211,
+            "text": "in this case, even if my computer is slow",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 191,
+            "start": 623.211,
+            "end": 626.211,
+            "text": "then I can run python very well",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 192,
+            "start": 626.211,
+            "end": 628.211,
+            "text": "and I can make new files here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 193,
+            "start": 628.211,
+            "end": 629.211,
+            "text": "I can make new files here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 194,
+            "start": 629.211,
+            "end": 631.211,
+            "text": "I can open new files here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 195,
+            "start": 631.211,
+            "end": 633.211,
+            "text": "and I can read this text here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 196,
+            "start": 633.211,
+            "end": 636.211,
+            "text": "I can keep it anywhere I want",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 197,
+            "start": 636.211,
+            "end": 639.211,
+            "text": "if I don't want to watch this video",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 198,
+            "start": 639.211,
+            "end": 642.211,
+            "text": "I can practice something",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 199,
+            "start": 642.211,
+            "end": 645.211,
+            "text": "I can make it small and park it here",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 200,
+            "start": 645.211,
+            "end": 648.211,
+            "text": "and when you want to see it",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 201,
+            "start": 648.211,
+            "end": 651.211,
+            "text": "you can make it bigger",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 202,
+            "start": 651.211,
+            "end": 654.211,
+            "text": "so it will be a very good learning experience",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 203,
+            "start": 654.211,
+            "end": 657.211,
+            "text": "I will request you all to make the official playlist of python",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 204,
+            "start": 657.211,
+            "end": 660.211,
+            "text": "100 days of code playlist",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 205,
+            "start": 660.211,
+            "end": 664.211,
+            "text": "like the video and subscribe the channel so that you don't miss any day",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 206,
+            "start": 664.211,
+            "end": 668.211,
+            "text": "this is the journey of 100 days of code and I don't want you to miss any day",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 207,
+            "start": 668.211,
+            "end": 672.211,
+            "text": "access the playlists of python bookmark it and save it",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 208,
+            "start": 672.211,
+            "end": 676.211,
+            "text": "I will meet you in the next video where we will talk about more good things",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 209,
+            "start": 676.211,
+            "end": 682.211,
+            "text": "and day 2 is going to be dedicated to some very interesting thing",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 210,
+            "start": 682.211,
+            "end": 686.211,
+            "text": "so you guys wait for day 2 and we will meet you guys in the next video",
+            "lecture_number": 1
+        },
+        {
+            "segment_id": 211,
+            "start": 686.211,
+            "end": 690.49097,
+            "text": "Thank you so much guys for watching this video and I will see you next time",
+            "lecture_number": 1
+        }
+    ]
+}

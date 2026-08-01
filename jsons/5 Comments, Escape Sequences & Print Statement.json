@@ -1,0 +1,2921 @@
+{
+    "lecture_number": 5,
+    "lecture_title": "5 Comments, Escape Sequences & Print Statement",
+    "source_file": "5 Comments, Escape Sequences & Print Statement.mp3",
+    "language": "English",
+    "duration": 1121.267959,
+    "segments": [
+        {
+            "segment_id": 1,
+            "start": 0,
+            "end": 3,
+            "text": "Welcome back to 100 days of code",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 2,
+            "start": 3,
+            "end": 8.599999,
+            "text": "In today's video we will see comments, escape sequence characters and print statement",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 3,
+            "start": 8.599999,
+            "end": 12.099999,
+            "text": "Whenever we do coding in Python programming language or any language",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 4,
+            "start": 12.099999,
+            "end": 16.5,
+            "text": "Sometimes we want to leave some text in that program which is not executed",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 5,
+            "start": 16.5,
+            "end": 19.699999,
+            "text": "Whatever we write in our program is executed by Python interpreter",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 6,
+            "start": 19.699999,
+            "end": 23.9,
+            "text": "But sometimes we want to write some lines in our program which is not executed",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 7,
+            "start": 23.9,
+            "end": 26.099998,
+            "text": "For example, if I am writing a program",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 8,
+            "start": 26.099998,
+            "end": 29.639997,
+            "text": "So it is possible that after 6 months I will forget what is happening in that program.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 9,
+            "start": 29.639997,
+            "end": 33.84,
+            "text": "So for me it will be natural to write some lines in my program.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 10,
+            "start": 33.84,
+            "end": 39.859997,
+            "text": "I would like to add some lines that tell future Harry what program he wrote.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 11,
+            "start": 39.859997,
+            "end": 43.339996,
+            "text": "Or if I am working with my friend Shivam.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 12,
+            "start": 43.339996,
+            "end": 45.76,
+            "text": "Or if I am working with my friend Rohan.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 13,
+            "start": 45.76,
+            "end": 49.719997,
+            "text": "So I have to tell them both what I am doing in the program.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 14,
+            "start": 49.719997,
+            "end": 52.1,
+            "text": "How is my program working?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 15,
+            "start": 52.1,
+            "end": 54.44,
+            "text": "In this way I will use comments.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 16,
+            "start": 54.44,
+            "end": 57.84,
+            "text": "We will also see escape sequence characters and print statement in this video.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 17,
+            "start": 57.84,
+            "end": 60.719997,
+            "text": "Let's go to the computer screen and let's get started.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 18,
+            "start": 70.4,
+            "end": 75.799995,
+            "text": "So what I will do here is that I am going to open my file main.py here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 19,
+            "start": 75.799995,
+            "end": 80.159996,
+            "text": "So I am going to files and I will open main.py here as always.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 20,
+            "start": 80.159996,
+            "end": 86.56,
+            "text": "and here the output of my main.py is going to be visible to you.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 21,
+            "start": 86.56,
+            "end": 90.119995,
+            "text": "So if I write print hey I am a good boy",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 22,
+            "start": 90.119995,
+            "end": 93.06,
+            "text": "then there is no doubt that I am a good boy",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 23,
+            "start": 93.06,
+            "end": 95.85999,
+            "text": "so here print will be printed.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 24,
+            "start": 95.85999,
+            "end": 99.96,
+            "text": "In fact, whatever you give in print statement in double quotes",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 25,
+            "start": 99.96,
+            "end": 102.159996,
+            "text": "you will get to see here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 26,
+            "start": 102.159996,
+            "end": 104.659996,
+            "text": "So here I got to see hey I am a good boy.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 27,
+            "start": 104.659996,
+            "end": 108.56,
+            "text": "And here you see that if I write hey I am a good boy",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 28,
+            "start": 108.56,
+            "end": 111.02,
+            "text": "and let's say I hit enter here and write",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 29,
+            "start": 111.02,
+            "end": 116.34,
+            "text": "and this viewer is also a good boy",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 30,
+            "start": 116.34,
+            "end": 117.939995,
+            "text": "slash girl, okay",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 31,
+            "start": 117.939995,
+            "end": 119.799995,
+            "text": "so if I run this here",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 32,
+            "start": 119.799995,
+            "end": 122,
+            "text": "so what red line is this that I am seeing?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 33,
+            "start": 122,
+            "end": 123.84,
+            "text": "this is a sign of danger",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 34,
+            "start": 123.84,
+            "end": 124.84,
+            "text": "what kind of error is this?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 35,
+            "start": 124.84,
+            "end": 126.84,
+            "text": "url while scanning string literal",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 36,
+            "start": 126.84,
+            "end": 128.64,
+            "text": "now let me tell you what it means",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 37,
+            "start": 128.64,
+            "end": 130.37999,
+            "text": "python is basically saying that",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 38,
+            "start": 130.37999,
+            "end": 131.08,
+            "text": "you know what",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 39,
+            "start": 131.08,
+            "end": 132.37999,
+            "text": "you wrote print here",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 40,
+            "start": 132.37999,
+            "end": 133.87999,
+            "text": "you started double-coding",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 41,
+            "start": 133.87999,
+            "end": 134.58,
+            "text": "okay",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 42,
+            "start": 134.58,
+            "end": 136.68,
+            "text": "but the enter you hit here",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 43,
+            "start": 136.68,
+            "end": 137.92,
+            "text": "I didn't like it at all",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 44,
+            "start": 137.92,
+            "end": 138.76,
+            "text": "I didn't like it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 45,
+            "start": 138.81999,
+            "end": 138.98,
+            "text": "Okay.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 46,
+            "start": 139.45999,
+            "end": 140.22,
+            "text": "So you will say.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 47,
+            "start": 140.3,
+            "end": 141.44,
+            "text": "Python what should I do?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 48,
+            "start": 141.54,
+            "end": 142.86,
+            "text": "I want a new line after boy.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 49,
+            "start": 143.64,
+            "end": 144.76,
+            "text": "Python says to you.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 50,
+            "start": 144.84,
+            "end": 145.48,
+            "text": "Okay.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 51,
+            "start": 145.92,
+            "end": 147.12,
+            "text": "You all want a new line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 52,
+            "start": 147.64,
+            "end": 148.54,
+            "text": "So you all do.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 53,
+            "start": 148.64,
+            "end": 149.68,
+            "text": "Escape sequence.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 54,
+            "start": 149.81999,
+            "end": 150.24,
+            "text": "Use characters.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 55,
+            "start": 152.23999,
+            "end": 154.42,
+            "text": "Here you all have to put backslash n.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 56,
+            "start": 155.12,
+            "end": 157.42,
+            "text": "And you don't have to hit this new line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 57,
+            "start": 157.78,
+            "end": 157.98,
+            "text": "Okay.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 58,
+            "start": 158.26,
+            "end": 159.04,
+            "text": "Just write backslash n.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 59,
+            "start": 159.36,
+            "end": 160.84,
+            "text": "Python will take care of it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 60,
+            "start": 161.31999,
+            "end": 161.84,
+            "text": "So you will say.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 61,
+            "start": 161.95999,
+            "end": 162.56,
+            "text": "Backslash n.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 62,
+            "start": 162.64,
+            "end": 162.92,
+            "text": "Okay.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 63,
+            "start": 163.23999,
+            "end": 164,
+            "text": "I am a good boy.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 64,
+            "start": 164.5,
+            "end": 165.08,
+            "text": "Backslash n.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 65,
+            "start": 165.22,
+            "end": 165.48,
+            "text": "Wrote it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 66,
+            "start": 165.88,
+            "end": 167.9,
+            "text": "You will run the code as soon as.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 67,
+            "start": 167.92,
+            "end": 171.52,
+            "text": "I am a good boy and this viewer is also a good boy",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 68,
+            "start": 171.52,
+            "end": 173.52,
+            "text": "slash, I have come to the new line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 69,
+            "start": 173.52,
+            "end": 175.12,
+            "text": "So what was this?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 70,
+            "start": 175.12,
+            "end": 176.22,
+            "text": "What was backslash?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 71,
+            "start": 176.22,
+            "end": 178.22,
+            "text": "This was an escape sequence character.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 72,
+            "start": 178.22,
+            "end": 180.31999,
+            "text": "I will talk about this today and tell you",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 73,
+            "start": 180.31999,
+            "end": 183.62,
+            "text": "what kind of escape sequence characters are there",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 74,
+            "start": 183.62,
+            "end": 186.22,
+            "text": "and what are the escape sequence characters.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 75,
+            "start": 186.22,
+            "end": 187.02,
+            "text": "Okay?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 76,
+            "start": 187.02,
+            "end": 190.02,
+            "text": "But before that, I would like to tell you what comments are.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 77,
+            "start": 190.02,
+            "end": 191.72,
+            "text": "Suppose I am working on a codebase.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 78,
+            "start": 191.72,
+            "end": 194.72,
+            "text": "I am making codewithherry.com with you.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 79,
+            "start": 194.72,
+            "end": 195.12,
+            "text": "Okay?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 80,
+            "start": 195.12,
+            "end": 197.22,
+            "text": "And we are making that website with great enthusiasm.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 81,
+            "start": 197.22,
+            "end": 199.72,
+            "text": "Both of them are working on it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 82,
+            "start": 199.82,
+            "end": 206.08,
+            "text": "Now, suppose I want to tell you that there is a new design on the homepage of codeway.com.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 83,
+            "start": 206.18001,
+            "end": 207.72,
+            "text": "And I will bring it after two days.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 84,
+            "start": 207.88,
+            "end": 211.16,
+            "text": "And I am going to comment that don't change this design.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 85,
+            "start": 211.32,
+            "end": 212.52,
+            "text": "Don't remove this line from here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 86,
+            "start": 212.52,
+            "end": 219.56,
+            "text": "I want to write here, hey Harry, please don't remove this line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 87,
+            "start": 219.8,
+            "end": 221,
+            "text": "Suppose I want to say this.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 88,
+            "start": 221.06,
+            "end": 222.6,
+            "text": "I say, don't remove this line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 89,
+            "start": 223.46,
+            "end": 224.9,
+            "text": "I am working on it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 90,
+            "start": 224.9,
+            "end": 228.09999,
+            "text": "I want to keep this in code base for this line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 91,
+            "start": 228.09999,
+            "end": 231.2,
+            "text": "But you can see that python is angry.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 92,
+            "start": 231.2,
+            "end": 233.5,
+            "text": "Nagraj is asking that what is going on?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 93,
+            "start": 233.5,
+            "end": 235.09999,
+            "text": "Where did this invalid syntax come from?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 94,
+            "start": 235.09999,
+            "end": 238.29999,
+            "text": "I understand print and many other syntaxes.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 95,
+            "start": 238.29999,
+            "end": 241.09999,
+            "text": "But this, hey Harry, please don't remove this line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 96,
+            "start": 241.09999,
+            "end": 242.09999,
+            "text": "I didn't like it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 97,
+            "start": 242.09999,
+            "end": 243.29999,
+            "text": "Python says this to us.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 98,
+            "start": 243.29999,
+            "end": 244.29999,
+            "text": "So we will run it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 99,
+            "start": 244.29999,
+            "end": 246.5,
+            "text": "So obviously we will get to see the error in this.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 100,
+            "start": 246.5,
+            "end": 249.7,
+            "text": "There is no doubt and you will also know what this is.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 101,
+            "start": 249.7,
+            "end": 252.09999,
+            "text": "But I still want to keep this line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 102,
+            "start": 252.09999,
+            "end": 253.59999,
+            "text": "Please, I say to python, please.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 103,
+            "start": 253.59999,
+            "end": 255.51999,
+            "text": "Python says, okay, don't cry like a kid.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 104,
+            "start": 255.7,
+            "end": 257.03998,
+            "text": "Yes, don't cry like a kid.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 105,
+            "start": 257.19998,
+            "end": 258.4,
+            "text": "I'll tell you how to keep it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 106,
+            "start": 258.75998,
+            "end": 260.81998,
+            "text": "Python says, look, I have comments.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 107,
+            "start": 261.24,
+            "end": 262.88,
+            "text": "Comments means you can keep any text.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 108,
+            "start": 263.34,
+            "end": 264.69998,
+            "text": "I don't care about that.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 109,
+            "start": 266.12,
+            "end": 268.34,
+            "text": "You'll say, wow, Python, you're so good.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 110,
+            "start": 269.12,
+            "end": 270.68,
+            "text": "Python says, yes, I'm so good.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 111,
+            "start": 270.97998,
+            "end": 271.52,
+            "text": "What should I do?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 112,
+            "start": 271.94,
+            "end": 273.02,
+            "text": "What should I do? I'm so good.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 113,
+            "start": 273.53998,
+            "end": 285.99268,
+            "text": "Python says you put a character like this And this will become a comment Okay what will become This will become a comment And after that if you have marked any line as comment first of all it is replete for you syntax highlighting",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 114,
+            "start": 285.99268,
+            "end": 288.59265,
+            "text": "in any id you will write syntax highlighting",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 115,
+            "start": 288.59265,
+            "end": 292.49268,
+            "text": "in this case this comment has started showing in green color",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 116,
+            "start": 292.49268,
+            "end": 294.69266,
+            "text": "and see here this syntax highlighting is working",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 117,
+            "start": 294.69266,
+            "end": 296.79266,
+            "text": "I have written print it is showing in yellow color",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 118,
+            "start": 296.79266,
+            "end": 299.99268,
+            "text": "after this string literal is showing in some orangish color",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 119,
+            "start": 299.99268,
+            "end": 303.29266,
+            "text": "then these brackets are also showing in different color",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 120,
+            "start": 303.29266,
+            "end": 304.79266,
+            "text": "error is showing in red color",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 121,
+            "start": 304.79266,
+            "end": 309.55267,
+            "text": "So this is syntax highlighting which gives you a rapplet or any IDE.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 122,
+            "start": 309.55267,
+            "end": 310.55267,
+            "text": "Okay.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 123,
+            "start": 310.55267,
+            "end": 312.55267,
+            "text": "Hey Harry, please don't remove this line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 124,
+            "start": 312.55267,
+            "end": 314.55267,
+            "text": "Now let's run it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 125,
+            "start": 314.55267,
+            "end": 316.55267,
+            "text": "And now our program is running.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 126,
+            "start": 316.55267,
+            "end": 320.55267,
+            "text": "That means I can write some text in my program.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 127,
+            "start": 320.55267,
+            "end": 321.55267,
+            "text": "I can put some information.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 128,
+            "start": 321.55267,
+            "end": 325.55267,
+            "text": "For example, I want to mark that the author of this program is Harry.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 129,
+            "start": 325.55267,
+            "end": 328.55267,
+            "text": "And let's say I want to mark this thing too.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 130,
+            "start": 328.55267,
+            "end": 331.55267,
+            "text": "That this course is 100 days of code.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 131,
+            "start": 331.55267,
+            "end": 332.55267,
+            "text": "Okay.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 132,
+            "start": 332.55267,
+            "end": 335.17267,
+            "text": "Suppose I want to write this thing.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 133,
+            "start": 335.17267,
+            "end": 336.13266,
+            "text": "So I can write it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 134,
+            "start": 336.13266,
+            "end": 337.23267,
+            "text": "I can write it here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 135,
+            "start": 337.23267,
+            "end": 339.23267,
+            "text": "Now I will tell you a secret.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 136,
+            "start": 339.23267,
+            "end": 340.53265,
+            "text": "What is that secret?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 137,
+            "start": 340.53265,
+            "end": 342.21265,
+            "text": "Now that is not a secret because I have told you.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 138,
+            "start": 342.21265,
+            "end": 344.43265,
+            "text": "You can select multiple lines.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 139,
+            "start": 344.43265,
+            "end": 347.43265,
+            "text": "And control or command if you are on Mac.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 140,
+            "start": 347.43265,
+            "end": 348.93265,
+            "text": "Control plus forward slash.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 141,
+            "start": 348.93265,
+            "end": 350.61267,
+            "text": "As you press this.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 142,
+            "start": 350.61267,
+            "end": 353.97266,
+            "text": "You can comment or uncomment any code base.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 143,
+            "start": 353.97266,
+            "end": 358.05267,
+            "text": "So whenever I see you commenting on many lines in a hurry.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 144,
+            "start": 358.05267,
+            "end": 359.21265,
+            "text": "So don't say how did you do it.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 145,
+            "start": 359.21265,
+            "end": 362.51266,
+            "text": "I would have done it with control plus forward slash.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 146,
+            "start": 362.51266,
+            "end": 367.71265,
+            "text": "So control plus forward slash, you can use this.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 147,
+            "start": 367.71265,
+            "end": 372.01266,
+            "text": "Any one line or multiple lines.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 148,
+            "start": 372.01266,
+            "end": 375.21265,
+            "text": "What happened to Siri? No Siri, I am not talking to you.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 149,
+            "start": 375.21265,
+            "end": 379.51266,
+            "text": "So here I was telling you that these multiple lines,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 150,
+            "start": 379.51266,
+            "end": 384.31265,
+            "text": "you can mark them as comments or you can uncomment them too.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 151,
+            "start": 384.31265,
+            "end": 386.81265,
+            "text": "Okay, that's great.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 152,
+            "start": 386.81265,
+            "end": 393.45267,
+            "text": "So here I have written that a comment is a part of coding file that the programmer does not want to execute.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 153,
+            "start": 393.65265,
+            "end": 399.85266,
+            "text": "Rather the programmer uses it to either explain a block of code or to avoid the execution of a specific part of code while testing.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 154,
+            "start": 400.03265,
+            "end": 400.65265,
+            "text": "Do you understand what I mean?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 155,
+            "start": 400.69266,
+            "end": 404.31265,
+            "text": "This means that let's say I write a comment here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 156,
+            "start": 405.01266,
+            "end": 405.83264,
+            "text": "Let's say I write code.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 157,
+            "start": 407.67267,
+            "end": 409.25266,
+            "text": "Let's say I want to write this here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 158,
+            "start": 409.47266,
+            "end": 412.19266,
+            "text": "Print hello word.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 159,
+            "start": 412.19266,
+            "end": 415.37268,
+            "text": "Now let's say I show my boss this program.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 160,
+            "start": 415.37268,
+            "end": 420.63266,
+            "text": "I write the program and the boss says this is very good",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 161,
+            "start": 420.63266,
+            "end": 423.63266,
+            "text": "but I don't like this, let's remove the hello word",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 162,
+            "start": 423.63266,
+            "end": 426.93268,
+            "text": "I select and do control forward slash",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 163,
+            "start": 426.93268,
+            "end": 428.93268,
+            "text": "and now I can remove this code",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 164,
+            "start": 428.93268,
+            "end": 434.13266,
+            "text": "now suppose my boss also asks my boss why did you remove the hello word",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 165,
+            "start": 434.13266,
+            "end": 435.13266,
+            "text": "it was looking so good",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 166,
+            "start": 435.13266,
+            "end": 438.13266,
+            "text": "so I can do this again",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 167,
+            "start": 438.13266,
+            "end": 440.13266,
+            "text": "and hello word will come again",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 168,
+            "start": 440.13266,
+            "end": 444.13266,
+            "text": "so this is how hello word can be commented or uncommented",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 169,
+            "start": 444.13266,
+            "end": 452.13266,
+            "text": "I have given you an example here, you don't need to write code, copy and paste it from here and run it like this.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 170,
+            "start": 452.13266,
+            "end": 460.13266,
+            "text": "As soon as you do this, you will not see an error in this single line comment, you will see a print statement.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 171,
+            "start": 460.13266,
+            "end": 464.13266,
+            "text": "I have given you another example here, you can write a comment after a line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 172,
+            "start": 464.13266,
+            "end": 467.13266,
+            "text": "means if you write something like this",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 173,
+            "start": 467.13266,
+            "end": 472.13266,
+            "text": "I am pasting it and I am doing it like this",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 174,
+            "start": 472.13266,
+            "end": 475.13266,
+            "text": "see I have written print and after that what I can do",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 175,
+            "start": 475.13266,
+            "end": 477.13266,
+            "text": "actually I removed this",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 176,
+            "start": 477.13266,
+            "end": 479.13266,
+            "text": "I should have put a bracket",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 177,
+            "start": 479.13266,
+            "end": 481.13266,
+            "text": "now see as soon as I write print here",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 178,
+            "start": 481.13266,
+            "end": 483.13266,
+            "text": "and after that I write hello world",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 179,
+            "start": 483.13266,
+            "end": 487.13266,
+            "text": "and after that I can write any comment here",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 180,
+            "start": 487.13266,
+            "end": 490.13266,
+            "text": "means my code will be executed",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 181,
+            "start": 490.13266,
+            "end": 492.13266,
+            "text": "and as soon as it will get this pound symbol",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 182,
+            "start": 492.13266,
+            "end": 495.63266,
+            "text": "and if it says ok, I understand whatever is written here, I don't want to execute it",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 183,
+            "start": 495.63266,
+            "end": 497.29266,
+            "text": "then I will ignore it",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 184,
+            "start": 497.29266,
+            "end": 501.43268,
+            "text": "so Python interpreter will ignore the printing hello word",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 185,
+            "start": 501.43268,
+            "end": 503.43268,
+            "text": "what if this doesn't happen?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 186,
+            "start": 503.43268,
+            "end": 505.43268,
+            "text": "obviously error will come",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 187,
+            "start": 505.43268,
+            "end": 507.43268,
+            "text": "you guys also know, what will come? syntax error",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 188,
+            "start": 507.43268,
+            "end": 510.43268,
+            "text": "it will be said what is this, what is printing hello word",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 189,
+            "start": 510.43268,
+            "end": 512.4327,
+            "text": "print hello word was fine",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 190,
+            "start": 512.4327,
+            "end": 513.4327,
+            "text": "python will say",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 191,
+            "start": 513.4327,
+            "end": 517.4327,
+            "text": "but it will say what is this printing hello word, I didn't like it",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 192,
+            "start": 517.4327,
+            "end": 519.4327,
+            "text": "which will be such a thing",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 193,
+            "start": 519.4327,
+            "end": 526.3127,
+            "text": "you can see here that as soon as I put the pound symbol here and after that I will run",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 194,
+            "start": 526.3127,
+            "end": 527.3127,
+            "text": "then it will run.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 195,
+            "start": 527.3127,
+            "end": 528.3127,
+            "text": "You can see that it ran.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 196,
+            "start": 528.3127,
+            "end": 533.1127,
+            "text": "Now see here what I can do is I can comment out the code.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 197,
+            "start": 533.1127,
+            "end": 534.1127,
+            "text": "I have already told you this.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 198,
+            "start": 534.1127,
+            "end": 538.1127,
+            "text": "But one more thing I would like to tell you that how will you write multi-line comments.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 199,
+            "start": 538.1127,
+            "end": 540.67267,
+            "text": "Now I will tell you the story of multi-line comments.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 200,
+            "start": 540.67267,
+            "end": 547.1127,
+            "text": "Suppose someone told me that, let's take this example, I will uncomment this.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 201,
+            "start": 547.1127,
+            "end": 550.1127,
+            "text": "Suppose someone asked me to uncomment these 3 lines.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 202,
+            "start": 550.1127,
+            "end": 551.3126,
+            "text": "I have 2 ways.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 203,
+            "start": 551.3126,
+            "end": 554.21265,
+            "text": "Now because I am living in the modern world,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 204,
+            "start": 554.21265,
+            "end": 565.7053,
+            "text": "I have IDE I have replit I have modern IDEs so I will select and do control forward slash This shortcut is provided by replit by VS code by modern IDEs so I will select them and do control forward slash This shortcut is provided by the VSCode by the modern IDEs",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 205,
+            "start": 565.7053,
+            "end": 569.7053,
+            "text": "which help you in commenting or uncommenting.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 206,
+            "start": 569.7053,
+            "end": 572.7053,
+            "text": "But if I couldn't do this, then what would I do?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 207,
+            "start": 572.7053,
+            "end": 575.7053,
+            "text": "For my convenience, I would put triple single quote.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 208,
+            "start": 575.7053,
+            "end": 579.7053,
+            "text": "And whatever I write in it, I am pressing down arrow by pressing alt,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 209,
+            "start": 579.7053,
+            "end": 580.7053,
+            "text": "by the way, to move the line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 210,
+            "start": 580.7053,
+            "end": 582.7053,
+            "text": "So you guys also learn this shortcut.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 211,
+            "start": 582.7053,
+            "end": 586.40533,
+            "text": "all the shortcuts of VS code work in replete",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 212,
+            "start": 586.40533,
+            "end": 588.40533,
+            "text": "so you won't face any problem",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 213,
+            "start": 588.40533,
+            "end": 591.40533,
+            "text": "and if you want to learn the shortcuts of VS code",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 214,
+            "start": 591.40533,
+            "end": 594.40533,
+            "text": "you can search google, I have a video on VS code",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 215,
+            "start": 594.40533,
+            "end": 596.40533,
+            "text": "but now we will focus on python",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 216,
+            "start": 596.40533,
+            "end": 600.40533,
+            "text": "so if I enclose anything in triple single quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 217,
+            "start": 600.40533,
+            "end": 602.40533,
+            "text": "then it will become a multi line comment",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 218,
+            "start": 602.40533,
+            "end": 605.40533,
+            "text": "previously written was not a multi line comment",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 219,
+            "start": 605.40533,
+            "end": 607.40533,
+            "text": "obviously it was a multi line comment",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 220,
+            "start": 607.40533,
+            "end": 610.40533,
+            "text": "so I wrote that here that you can use pound symbol",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 221,
+            "start": 610.40533,
+            "end": 612.40533,
+            "text": "to write multi line comment",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 222,
+            "start": 612.40533,
+            "end": 616.7053,
+            "text": "but this way you can use triple single code or triple double code",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 223,
+            "start": 616.7053,
+            "end": 617.7053,
+            "text": "I will tell you this too",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 224,
+            "start": 617.7053,
+            "end": 620.10535,
+            "text": "our triple single code program is working",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 225,
+            "start": 620.10535,
+            "end": 622.10535,
+            "text": "but the triple double code one will also work",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 226,
+            "start": 622.10535,
+            "end": 624.60535,
+            "text": "1,2,3 I have added triple double code",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 227,
+            "start": 624.60535,
+            "end": 626.10535,
+            "text": "and I will do one more thing",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 228,
+            "start": 626.10535,
+            "end": 628.10535,
+            "text": "I will press shift and control x",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 229,
+            "start": 628.10535,
+            "end": 631.10535,
+            "text": "I will press control v and now I will run it",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 230,
+            "start": 631.10535,
+            "end": 633.10535,
+            "text": "then it will work after that",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 231,
+            "start": 633.10535,
+            "end": 633.60535,
+            "text": "ok",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 232,
+            "start": 633.60535,
+            "end": 634.7053,
+            "text": "are you seeing",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 233,
+            "start": 634.7053,
+            "end": 636.40533,
+            "text": "it worked here",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 234,
+            "start": 636.40533,
+            "end": 637.40533,
+            "text": "very good",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 235,
+            "start": 637.40533,
+            "end": 639.10535,
+            "text": "it is fun",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 236,
+            "start": 639.10535,
+            "end": 643.10535,
+            "text": "Now, we can comment anything like this.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 237,
+            "start": 643.10535,
+            "end": 645.60535,
+            "text": "If I have written any line or multiple lines,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 238,
+            "start": 645.60535,
+            "end": 650.10535,
+            "text": "I will select them and press Ctrl or Cmd plus forward slash.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 239,
+            "start": 650.10535,
+            "end": 654.60535,
+            "text": "So, I can use this shortcut to comment.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 240,
+            "start": 654.60535,
+            "end": 658.10535,
+            "text": "Okay, I hope you understood this thing.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 241,
+            "start": 658.10535,
+            "end": 661.10535,
+            "text": "Let's talk about escape sequence characters.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 242,
+            "start": 661.10535,
+            "end": 665.10535,
+            "text": "If you want to insert characters in a string,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 243,
+            "start": 665.10535,
+            "end": 667.10535,
+            "text": "for example, it is written here,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 244,
+            "start": 667.10535,
+            "end": 670.7653,
+            "text": "Hey I am a good boy and after that I have to insert a character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 245,
+            "start": 670.7653,
+            "end": 672.7653,
+            "text": "Let's say I have to insert a newline character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 246,
+            "start": 672.7653,
+            "end": 674.2653,
+            "text": "So how will I do that?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 247,
+            "start": 674.2653,
+            "end": 677.0053,
+            "text": "I will do one thing, I will comment out this",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 248,
+            "start": 677.0053,
+            "end": 681.1453,
+            "text": "So that you guys will only see the output of this print statement",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 249,
+            "start": 681.1453,
+            "end": 685.5053,
+            "text": "You guys understood why I did this so that you guys can focus on this print statement",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 250,
+            "start": 685.5053,
+            "end": 690.0453,
+            "text": "Hey I am a good boy and this viewer is also a good boy slash girl",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 251,
+            "start": 690.0453,
+            "end": 693.8053,
+            "text": "Now see here, the tutorial I have written",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 252,
+            "start": 693.8053,
+            "end": 694.8053,
+            "text": "What have I written in this?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 253,
+            "start": 694.8053,
+            "end": 700.8053,
+            "text": "I have written that to insert characters that cannot directly be used in a string, we use escape sequence character.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 254,
+            "start": 700.8053,
+            "end": 707.8053,
+            "text": "So now one thing, a character that cannot be used directly in a string, we use escape sequence character.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 255,
+            "start": 707.8053,
+            "end": 711.8053,
+            "text": "For example, if I enter a newline character, literally put it here, then there will be an error.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 256,
+            "start": 711.8053,
+            "end": 714.8053,
+            "text": "Because python will not be able to parse this thing.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 257,
+            "start": 714.8053,
+            "end": 717.8053,
+            "text": "If you put a newline in a string, literally, then it will not be able to parse.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 258,
+            "start": 717.8053,
+            "end": 719.8053,
+            "text": "So we put a newline character.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 259,
+            "start": 719.8053,
+            "end": 723.8053,
+            "text": "backslash plus n, it looks like two characters but it is one character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 260,
+            "start": 723.8053,
+            "end": 725.8053,
+            "text": "this is called escape sequence character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 261,
+            "start": 725.8053,
+            "end": 728.8053,
+            "text": "backslash n is a character which is a newline character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 262,
+            "start": 728.8053,
+            "end": 732.8053,
+            "text": "it is an escape sequence character which you can put in a string anytime",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 263,
+            "start": 732.8053,
+            "end": 734.8053,
+            "text": "so you will get to see a newline like this",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 264,
+            "start": 734.8053,
+            "end": 739.8053,
+            "text": "so if I run this now, then hey I am a good boy will come in a newline",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 265,
+            "start": 739.8053,
+            "end": 744.8053,
+            "text": "what about I want to enclose hey I am a good boy in double code",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 266,
+            "start": 744.8053,
+            "end": 747.8053,
+            "text": "something like this, this should work right, what is the problem in this",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 267,
+            "start": 747.8053,
+            "end": 751.8053,
+            "text": "If you think like this, then you see this red line?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 268,
+            "start": 751.8053,
+            "end": 753.40533,
+            "text": "Raplet gave a sign,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 269,
+            "start": 753.40533,
+            "end": 754.8053,
+            "text": "he rang the danger bell,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 270,
+            "start": 754.8053,
+            "end": 755.8053,
+            "text": "TUN TUN TUN TUN TUN TUN",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 271,
+            "start": 755.8053,
+            "end": 756.8053,
+            "text": "Okay?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 272,
+            "start": 756.8053,
+            "end": 757.8053,
+            "text": "So IDE rang the danger bell,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 273,
+            "start": 757.8053,
+            "end": 760.8053,
+            "text": "said don't even try to run it,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 274,
+            "start": 760.8053,
+            "end": 762.8053,
+            "text": "and if you do, then see this will happen.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 275,
+            "start": 762.8053,
+            "end": 763.8053,
+            "text": "You will get to see an error,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 276,
+            "start": 763.8053,
+            "end": 764.8053,
+            "text": "invalid syntax.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 277,
+            "start": 764.8053,
+            "end": 766.8053,
+            "text": "Now you will say, what is the problem in this?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 278,
+            "start": 766.8053,
+            "end": 768.8053,
+            "text": "Do you know what is the problem in this?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 279,
+            "start": 768.8053,
+            "end": 769.8053,
+            "text": "When you started print statement,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 280,
+            "start": 769.8053,
+            "end": 772.8053,
+            "text": "and then you started your string with double quotes,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 281,
+            "start": 772.8053,
+            "end": 774.8053,
+            "text": "then confusion came here,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 282,
+            "start": 774.8053,
+            "end": 776.8053,
+            "text": "that this string is starting here,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 283,
+            "start": 776.8053,
+            "end": 777.8053,
+            "text": "So, it's ending here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 284,
+            "start": 777.8053,
+            "end": 780.3053,
+            "text": "Now, you know that it's not ending here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 285,
+            "start": 780.3053,
+            "end": 781.3053,
+            "text": "It's ending here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 286,
+            "start": 781.3053,
+            "end": 784.3053,
+            "text": "But, our Python interpreter gets confused.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 287,
+            "start": 784.3053,
+            "end": 786.3053,
+            "text": "He says, you've used double quotes here,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 288,
+            "start": 786.3053,
+            "end": 787.3053,
+            "text": "you've used double quotes here again,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 289,
+            "start": 787.3053,
+            "end": 788.8053,
+            "text": "it means it's ending here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 290,
+            "start": 788.8053,
+            "end": 790.8053,
+            "text": "Okay, it's ending here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 291,
+            "start": 790.8053,
+            "end": 791.8053,
+            "text": "Then, what is this?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 292,
+            "start": 791.8053,
+            "end": 793.8053,
+            "text": "This is invalid syntax for Python.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 293,
+            "start": 793.8053,
+            "end": 795.8053,
+            "text": "Because, if this double quote comes from here,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 294,
+            "start": 795.8053,
+            "end": 796.8053,
+            "text": "that it's making a string,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 295,
+            "start": 796.8053,
+            "end": 798.8053,
+            "text": "then, what is this good boy?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 296,
+            "start": 798.8053,
+            "end": 800.8053,
+            "text": "So, here you'll see an error.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 297,
+            "start": 800.8053,
+            "end": 801.8053,
+            "text": "So, to avoid this,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 298,
+            "start": 801.8053,
+            "end": 804.8053,
+            "text": "we don't use double quote character.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 299,
+            "start": 804.8053,
+            "end": 807.34534,
+            "text": "we use backslash double quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 300,
+            "start": 807.36536,
+            "end": 810.6853,
+            "text": "which is a double quote escape sequence character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 301,
+            "start": 810.7053,
+            "end": 812.1853,
+            "text": "so this is one character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 302,
+            "start": 812.2053,
+            "end": 813.74536,
+            "text": "this is one character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 303,
+            "start": 813.7653,
+            "end": 814.9453,
+            "text": "now I'll run it",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 304,
+            "start": 814.96533,
+            "end": 816.9453,
+            "text": "so here I'll see only double quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 305,
+            "start": 816.96533,
+            "end": 818.5853,
+            "text": "see I'm a good boy",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 306,
+            "start": 818.60535,
+            "end": 820.1653,
+            "text": "coming in double quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 307,
+            "start": 820.1853,
+            "end": 821.4253,
+            "text": "did you see backslash here?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 308,
+            "start": 821.4453,
+            "end": 822.36536,
+            "text": "no",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 309,
+            "start": 822.3853,
+            "end": 825.0253,
+            "text": "but I used backslash",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 310,
+            "start": 825.0453,
+            "end": 825.98535,
+            "text": "why?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 311,
+            "start": 826.0053,
+            "end": 829.0053,
+            "text": "because I wanted to use backslash double quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 312,
+            "start": 829.0253,
+            "end": 830.0253,
+            "text": "which is one character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 313,
+            "start": 830.0453,
+            "end": 832.6453,
+            "text": "it looks like two but it's one character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 314,
+            "start": 832.6653,
+            "end": 833.6653,
+            "text": "backslash double quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 315,
+            "start": 833.6653,
+            "end": 848.818,
+            "text": "which produces a single double quote in the output What happens is an escape sequence character An escape sequence character is a backslash followed by the character you want to insert an example of a character that cannot be directly used in a string",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 316,
+            "start": 848.818,
+            "end": 854.998,
+            "text": "if the string in your print is made in a single quote like this",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 317,
+            "start": 854.998,
+            "end": 856.798,
+            "text": "then you can't use a single quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 318,
+            "start": 856.798,
+            "end": 858.018,
+            "text": "do you understand?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 319,
+            "start": 858.018,
+            "end": 861.398,
+            "text": "we will study these things in detail in the chapter on strings",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 320,
+            "start": 861.398,
+            "end": 864.898,
+            "text": "but if I put it in a single quote, then I can't put a single quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 321,
+            "start": 864.898,
+            "end": 867.138,
+            "text": "I have to put backslash single quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 322,
+            "start": 867.138,
+            "end": 868.558,
+            "text": "See, error has come",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 323,
+            "start": 868.558,
+            "end": 870.258,
+            "text": "If I put backslash single quote",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 324,
+            "start": 870.258,
+            "end": 871.758,
+            "text": "Then this single quote will come",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 325,
+            "start": 871.758,
+            "end": 872.758,
+            "text": "After hey I am",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 326,
+            "start": 872.758,
+            "end": 874.458,
+            "text": "A single quote has come",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 327,
+            "start": 874.458,
+            "end": 876.958,
+            "text": "So I can put single quote in strings like this",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 328,
+            "start": 876.958,
+            "end": 879.458,
+            "text": "So this was our escape sequence character",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 329,
+            "start": 879.458,
+            "end": 881.15796,
+            "text": "I hope you understood",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 330,
+            "start": 881.15796,
+            "end": 882.898,
+            "text": "Now I want to tell you",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 331,
+            "start": 882.898,
+            "end": 885.458,
+            "text": "Some more things about print statement",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 332,
+            "start": 885.458,
+            "end": 887.258,
+            "text": "The first thing I want to tell you is",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 333,
+            "start": 887.258,
+            "end": 891.298,
+            "text": "That in print you can give multiple values",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 334,
+            "start": 891.298,
+            "end": 893.698,
+            "text": "Like I can give here hey, six and seven",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 335,
+            "start": 893.698,
+            "end": 896.998,
+            "text": "I can give these three values and if I run it, I will get to see all three.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 336,
+            "start": 896.998,
+            "end": 898.798,
+            "text": "Hey, 6 and 7.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 337,
+            "start": 898.798,
+            "end": 901.798,
+            "text": "As you can see here in your computer screen.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 338,
+            "start": 901.798,
+            "end": 905.89795,
+            "text": "Now after this, another parameter is a separator.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 339,
+            "start": 905.89795,
+            "end": 910.09796,
+            "text": "I here, SCP is equal to, if I put this character here.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 340,
+            "start": 910.09796,
+            "end": 914.498,
+            "text": "And now I run it, you will get to see, when I put SCP is equal to this,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 341,
+            "start": 914.498,
+            "end": 917.298,
+            "text": "it will be separated from tilde character.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 342,
+            "start": 917.298,
+            "end": 921.998,
+            "text": "As you can see here, after hey, a tilde came, then another tilde came.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 343,
+            "start": 921.998,
+            "end": 928.938,
+            "text": "So whenever you want to join, you can do it with a given separator like I just did.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 344,
+            "start": 928.938,
+            "end": 929.59796,
+            "text": "Okay?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 345,
+            "start": 929.59796,
+            "end": 930.998,
+            "text": "So you can do this.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 346,
+            "start": 930.998,
+            "end": 934.358,
+            "text": "After this, there's another parameter, end is equal to.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 347,
+            "start": 934.358,
+            "end": 938.89795,
+            "text": "Suppose I write 009 instead of end is equal to.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 348,
+            "start": 938.89795,
+            "end": 940.09796,
+            "text": "What does this mean?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 349,
+            "start": 940.09796,
+            "end": 944.53796,
+            "text": "It means that if I write a print statement,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 350,
+            "start": 944.53796,
+            "end": 947.998,
+            "text": "and suppose I write print harry and run it,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 351,
+            "start": 947.998,
+            "end": 951.39795,
+            "text": "then you can see that it will get 6, 7.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 352,
+            "start": 951.39795,
+            "end": 955.39795,
+            "text": "then the next print statement will be 009",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 353,
+            "start": 955.39795,
+            "end": 959.89795,
+            "text": "ideally we will write end is equal to 009 backslash n",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 354,
+            "start": 959.89795,
+            "end": 964.15796,
+            "text": "we can also write end is equal to null",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 355,
+            "start": 964.15796,
+            "end": 966.15796,
+            "text": "by default backslash n",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 356,
+            "start": 966.15796,
+            "end": 968.15796,
+            "text": "we can also write end is equal to null",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 357,
+            "start": 968.15796,
+            "end": 970.15796,
+            "text": "you should also know this",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 358,
+            "start": 970.15796,
+            "end": 973.15796,
+            "text": "here I have written 009 backslash n",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 359,
+            "start": 973.15796,
+            "end": 975.15796,
+            "text": "so when I will run the next print statement",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 360,
+            "start": 975.15796,
+            "end": 979.15796,
+            "text": "009 backslash n will be appended in this print statement",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 361,
+            "start": 979.15796,
+            "end": 981.65796,
+            "text": "what is the difference between sep and end?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 362,
+            "start": 981.65796,
+            "end": 986.15796,
+            "text": "sep means that the multiple values given in the same print statement",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 363,
+            "start": 986.15796,
+            "end": 988.15796,
+            "text": "will be separated from something",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 364,
+            "start": 988.15796,
+            "end": 991.15796,
+            "text": "the default separator is space",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 365,
+            "start": 991.15796,
+            "end": 994.15796,
+            "text": "as I have written here that the default separator is space",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 366,
+            "start": 994.15796,
+            "end": 997.15796,
+            "text": "then end means specify what to print at the end",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 367,
+            "start": 997.15796,
+            "end": 1000.15796,
+            "text": "when this print statement ends, what to print?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 368,
+            "start": 1000.15796,
+            "end": 1002.15796,
+            "text": "you can write anything here, it will be printed",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 369,
+            "start": 1002.15796,
+            "end": 1005.15796,
+            "text": "by default, there is a new line",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 370,
+            "start": 1005.15796,
+            "end": 1007.15796,
+            "text": "if you want to override this behavior",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 371,
+            "start": 1007.15796,
+            "end": 1009.65796,
+            "text": "to check that if you go from one print to another print,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 372,
+            "start": 1009.65796,
+            "end": 1010.65796,
+            "text": "then there should be no new line.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 373,
+            "start": 1010.65796,
+            "end": 1012.65796,
+            "text": "Like you see, I run this print statement.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 374,
+            "start": 1012.65796,
+            "end": 1015.15796,
+            "text": "After this, a new line is automatically printed.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 375,
+            "start": 1015.15796,
+            "end": 1018.15796,
+            "text": "After this, a new line is automatically printed",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 376,
+            "start": 1018.15796,
+            "end": 1020.15796,
+            "text": "if I don't put this end is equal to.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 377,
+            "start": 1020.15796,
+            "end": 1023.65796,
+            "text": "But because I have put end is equal to 009 backslash n,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 378,
+            "start": 1023.65796,
+            "end": 1025.158,
+            "text": "that's why here,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 379,
+            "start": 1025.158,
+            "end": 1027.658,
+            "text": "this will be printed after this print statement.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 380,
+            "start": 1027.658,
+            "end": 1029.658,
+            "text": "And sep is separator.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 381,
+            "start": 1029.658,
+            "end": 1031.658,
+            "text": "That you have given multiple values in one print,",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 382,
+            "start": 1031.658,
+            "end": 1032.658,
+            "text": "so what is between them?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 383,
+            "start": 1032.658,
+            "end": 1033.658,
+            "text": "Okay?",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 384,
+            "start": 1033.658,
+            "end": 1034.658,
+            "text": "Great.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 385,
+            "start": 1034.658,
+            "end": 1036.658,
+            "text": "Now after this, there is one more argument, file.",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 386,
+            "start": 1036.658,
+            "end": 1039.278,
+            "text": "and keep this in mind",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 387,
+            "start": 1039.278,
+            "end": 1042.478,
+            "text": "I wrote this because I want you to know",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 388,
+            "start": 1042.478,
+            "end": 1045.058,
+            "text": "that you can write a print statement on a file",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 389,
+            "start": 1045.058,
+            "end": 1046.558,
+            "text": "an object with a write method",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 390,
+            "start": 1046.558,
+            "end": 1048.978,
+            "text": "default is sys.stdout",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 391,
+            "start": 1048.978,
+            "end": 1050.598,
+            "text": "means it will write on stdout",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 392,
+            "start": 1050.598,
+            "end": 1053.078,
+            "text": "wherever you are running it will show you on the console",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 393,
+            "start": 1053.078,
+            "end": 1056.478,
+            "text": "we will talk about this fourth argument later",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 394,
+            "start": 1056.478,
+            "end": 1059.218,
+            "text": "I will come to this in detail in the upcoming videos",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 395,
+            "start": 1059.218,
+            "end": 1061.558,
+            "text": "as we progress in this course",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 396,
+            "start": 1061.558,
+            "end": 1063.158,
+            "text": "now I have written one more thing here",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 397,
+            "start": 1063.158,
+            "end": 1065.218,
+            "text": "parameters 2 and 4 are optional",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 398,
+            "start": 1065.218,
+            "end": 1067.218,
+            "text": "2 and 4 parameters are optional",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 399,
+            "start": 1067.218,
+            "end": 1072.218,
+            "text": "means you don't need to put separator, end and all these things",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 400,
+            "start": 1072.218,
+            "end": 1073.718,
+            "text": "you don't need to write file also",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 401,
+            "start": 1073.718,
+            "end": 1075.718,
+            "text": "without this your print statement works",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 402,
+            "start": 1075.718,
+            "end": 1077.718,
+            "text": "like we saw where we put separator",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 403,
+            "start": 1077.718,
+            "end": 1080.718,
+            "text": "neither we put end nor we gave multiple values",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 404,
+            "start": 1080.718,
+            "end": 1082.218,
+            "text": "you can give single value also",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 405,
+            "start": 1082.218,
+            "end": 1085.218,
+            "text": "but if you give multiple values also then also it will work",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 406,
+            "start": 1085.218,
+            "end": 1086.218,
+            "text": "ok",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 407,
+            "start": 1086.218,
+            "end": 1087.718,
+            "text": "I hope you are enjoying",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 408,
+            "start": 1087.718,
+            "end": 1090.718,
+            "text": "if you haven't accessed this code yet then do it",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 409,
+            "start": 1090.718,
+            "end": 1092.718,
+            "text": "do bookmark all the playlists",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 410,
+            "start": 1092.718,
+            "end": 1094.718,
+            "text": "because all the videos are going to be added in that playlist",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 411,
+            "start": 1094.718,
+            "end": 1095.918,
+            "text": "Click on the top",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 412,
+            "start": 1095.918,
+            "end": 1098.718,
+            "text": "Click here and bookmark this playlist",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 413,
+            "start": 1098.718,
+            "end": 1101.1179,
+            "text": "And click here and save it",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 414,
+            "start": 1101.1179,
+            "end": 1102.718,
+            "text": "That's all for this video guys",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 415,
+            "start": 1102.718,
+            "end": 1105.1179,
+            "text": "Thank you so much guys for watching this video",
+            "lecture_number": 5
+        },
+        {
+            "segment_id": 416,
+            "start": 1105.1179,
+            "end": 1108.318,
+            "text": "And I will see you next time",
+            "lecture_number": 5
+        }
+    ]
+}

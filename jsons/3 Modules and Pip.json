@@ -1,0 +1,1745 @@
+{
+    "lecture_number": 3,
+    "lecture_title": "3 Modules and Pip",
+    "source_file": "3 Modules and Pip.mp3",
+    "language": "English",
+    "duration": 760.551433718,
+    "segments": [
+        {
+            "segment_id": 1,
+            "start": 0,
+            "end": 2.56,
+            "text": "Welcome back to 100 days of code guys",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 2,
+            "start": 2.56,
+            "end": 5.44,
+            "text": "In today's video we will talk about modules",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 3,
+            "start": 5.44,
+            "end": 7.24,
+            "text": "And what is pip about",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 4,
+            "start": 7.24,
+            "end": 9.84,
+            "text": "Modules are basically used to borrow other people's code",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 5,
+            "start": 9.84,
+            "end": 14.04,
+            "text": "That means you can use the code written by someone else in your python program",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 6,
+            "start": 14.04,
+            "end": 15.24,
+            "text": "With the help of modules",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 7,
+            "start": 15.24,
+            "end": 16.56,
+            "text": "Modules are of two types",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 8,
+            "start": 16.56,
+            "end": 18.039999,
+            "text": "We have built-in modules",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 9,
+            "start": 18.039999,
+            "end": 19.76,
+            "text": "And we have external modules",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 10,
+            "start": 19.76,
+            "end": 21.96,
+            "text": "Which are installed with the help of pip",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 11,
+            "start": 21.96,
+            "end": 24.84,
+            "text": "External modules are the code that people have written",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 12,
+            "start": 24.84,
+            "end": 28.359999,
+            "text": "And they want you to use their code in your python program",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 13,
+            "start": 28.359999,
+            "end": 30.359999,
+            "text": "Let's say I am using this phone",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 14,
+            "start": 30.359999,
+            "end": 32.359997,
+            "text": "And I don't know what is going on inside this phone",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 15,
+            "start": 32.359997,
+            "end": 34.359997,
+            "text": "How is it working?",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 16,
+            "start": 34.359997,
+            "end": 36.359997,
+            "text": "I am able to use this phone even after that",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 17,
+            "start": 36.359997,
+            "end": 38.359997,
+            "text": "This is an external module for me",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 18,
+            "start": 38.359997,
+            "end": 40.359997,
+            "text": "I don't know what is its implementation",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 19,
+            "start": 40.359997,
+            "end": 41.359997,
+            "text": "But I am able to use it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 20,
+            "start": 41.359997,
+            "end": 43.359997,
+            "text": "Built-in modules on the other hand",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 21,
+            "start": 43.359997,
+            "end": 46.359997,
+            "text": "Are some modules that are shipped with Python programming language",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 22,
+            "start": 46.359997,
+            "end": 49.359997,
+            "text": "That means you don't need to install externally",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 23,
+            "start": 49.359997,
+            "end": 51.359997,
+            "text": "We take modules in practice",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 24,
+            "start": 51.359997,
+            "end": 54.359997,
+            "text": "Because we don't want to code everything from scratch",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 25,
+            "start": 54.359997,
+            "end": 57.359997,
+            "text": "If you are working in a big machine learning program",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 26,
+            "start": 57.36,
+            "end": 61.36,
+            "text": "you are making a self-driving car with artificial intelligence",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 27,
+            "start": 61.36,
+            "end": 65.36,
+            "text": "then you will not want to write an average of 10 numbers",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 28,
+            "start": 65.36,
+            "end": 68.36,
+            "text": "or write a program to get the geometric mean of 10 numbers again",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 29,
+            "start": 68.36,
+            "end": 70.36,
+            "text": "human error can come in this",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 30,
+            "start": 70.36,
+            "end": 73.36,
+            "text": "this code which is written inside the module",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 31,
+            "start": 73.36,
+            "end": 74.36,
+            "text": "it is well tested",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 32,
+            "start": 74.36,
+            "end": 76.36,
+            "text": "it is written by experts",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 33,
+            "start": 76.36,
+            "end": 78.36,
+            "text": "and because many people have used it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 34,
+            "start": 78.36,
+            "end": 81.36,
+            "text": "so there are very few chances of error in it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 35,
+            "start": 81.36,
+            "end": 84.36,
+            "text": "if you want, you can write the program from scratch for your understanding",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 36,
+            "start": 84.36,
+            "end": 91.36,
+            "text": "But if you guys use modules, then you will save time, effort and you will be able to work on something big.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 37,
+            "start": 91.36,
+            "end": 96.36,
+            "text": "Let's go to the computer screen and we will install some modules and see how all these things work.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 38,
+            "start": 96.36,
+            "end": 98.36,
+            "text": "Let's get started.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 39,
+            "start": 107.36,
+            "end": 112.36,
+            "text": "So guys, I have come inside my computer screen and I will open my day 3 raffle here quickly.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 40,
+            "start": 112.36,
+            "end": 117.04,
+            "text": "and here you will get to see this video which I am recording now",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 41,
+            "start": 117.04,
+            "end": 120.48,
+            "text": "but because this video is not recorded here, I will put it aside",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 42,
+            "start": 120.48,
+            "end": 122.68,
+            "text": "you will get to see the video here, by the way, let me tell you",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 43,
+            "start": 122.68,
+            "end": 126.48,
+            "text": "and along with that, I will adjust it in some way",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 44,
+            "start": 126.48,
+            "end": 129.64,
+            "text": "you can adjust it according to you",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 45,
+            "start": 129.64,
+            "end": 133.92,
+            "text": "I want to tell you quickly what are the modules in Python",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 46,
+            "start": 133.92,
+            "end": 138.6,
+            "text": "whenever you write any code in Python programming language",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 47,
+            "start": 138.6,
+            "end": 139.96,
+            "text": "then you can write it in two ways",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 48,
+            "start": 139.96,
+            "end": 141.68,
+            "text": "either you are writing that code yourself",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 49,
+            "start": 141.68,
+            "end": 144.14,
+            "text": "or you can take help from modules",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 50,
+            "start": 144.14,
+            "end": 146.93999,
+            "text": "if you have installed python in your computer",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 51,
+            "start": 146.93999,
+            "end": 148.73999,
+            "text": "and you go to your terminal",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 52,
+            "start": 148.73999,
+            "end": 150.09999,
+            "text": "and you type pip",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 53,
+            "start": 150.09999,
+            "end": 152.14,
+            "text": "then you will get to see a utility",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 54,
+            "start": 152.14,
+            "end": 155.01999,
+            "text": "because I am in mac, pip 3 will work in my computer",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 55,
+            "start": 155.01999,
+            "end": 157.4,
+            "text": "if you are in linux or mac then pip 3 will work",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 56,
+            "start": 157.4,
+            "end": 158.98,
+            "text": "in windows pip works",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 57,
+            "start": 158.98,
+            "end": 163.29999,
+            "text": "but as I wrote pip 3, I got to see a lot of things",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 58,
+            "start": 163.29999,
+            "end": 166.48,
+            "text": "if I write pip 3 install pandas",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 59,
+            "start": 166.48,
+            "end": 168.81999,
+            "text": "now you don't need to know what pandas are",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 60,
+            "start": 168.81999,
+            "end": 170.06,
+            "text": "what I am writing",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 61,
+            "start": 170.06,
+            "end": 176.18,
+            "text": "So you can see here it is writing collecting pandas, it is downloading a package from 1.1 MBPS.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 62,
+            "start": 176.18,
+            "end": 178.38,
+            "text": "Let me explain what is going on here.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 63,
+            "start": 178.38,
+            "end": 197.17796,
+            "text": "When I write pip install pandas then I give command to my pip that I have to install a package named pandas Now what is pandas It is a data analysis library as you can see here But let me tell you that you can use many modules in the same way I have used Pandas here",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 64,
+            "start": 197.17796,
+            "end": 201.17796,
+            "text": "Now I will tell you a very good analogy to explain these built-in modules and external modules.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 65,
+            "start": 201.17796,
+            "end": 205.17796,
+            "text": "When you were young, your mother used to send you to buy things.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 66,
+            "start": 205.17796,
+            "end": 210.17796,
+            "text": "And she used to say to you, go and buy milk, go and buy curd, or bread, butter.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 67,
+            "start": 210.17796,
+            "end": 213.17796,
+            "text": "And whatever you used to bring home and keep, it was available at your home.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 68,
+            "start": 213.17796,
+            "end": 215.89796,
+            "text": "So you were basically the package manager of your home.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 69,
+            "start": 216.01796,
+            "end": 219.19797,
+            "text": "Whatever you needed, you used to bring it from a suitable place and keep it at home.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 70,
+            "start": 219.83797,
+            "end": 221.55797,
+            "text": "In the same way, Pip is a package manager.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 71,
+            "start": 222.33797,
+            "end": 226.11797,
+            "text": "Whatever you need, he brings it from the internet and installs it in your Python interpreter.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 72,
+            "start": 227.01796,
+            "end": 230.59796,
+            "text": "For example, he has installed Pandas here as you can see.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 73,
+            "start": 230.97797,
+            "end": 231.69797,
+            "text": "Now I can use Pandas.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 74,
+            "start": 233.21796,
+            "end": 234.55797,
+            "text": "But does it need to bring everything?",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 75,
+            "start": 235.27795,
+            "end": 238.77795,
+            "text": "If you need a refrigerator, then almost every house has a refrigerator.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 76,
+            "start": 239.31796,
+            "end": 241.69797,
+            "text": "And you don't need to bring the refrigerator from outside.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 77,
+            "start": 241.69797,
+            "end": 243.69797,
+            "text": "It is a built-in module.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 78,
+            "start": 243.69797,
+            "end": 245.69797,
+            "text": "It is present in your home.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 79,
+            "start": 245.69797,
+            "end": 250.69797,
+            "text": "Every home has a needle, a thread, a spoon, a plate.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 80,
+            "start": 250.69797,
+            "end": 252.69797,
+            "text": "So these are all built-in modules.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 81,
+            "start": 252.69797,
+            "end": 253.69797,
+            "text": "They are found in every home.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 82,
+            "start": 253.69797,
+            "end": 255.69797,
+            "text": "So you don't have to bring them from outside every time.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 83,
+            "start": 255.69797,
+            "end": 258.69797,
+            "text": "Similarly, built-in modules and external modules work.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 84,
+            "start": 258.69797,
+            "end": 261.69797,
+            "text": "So whatever module we have to install, we can install it with the help of pip.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 85,
+            "start": 261.69797,
+            "end": 263.69797,
+            "text": "And after that, if I write Python 3 here.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 86,
+            "start": 263.69797,
+            "end": 265.69797,
+            "text": "And if you are in Windows, then write Python.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 87,
+            "start": 265.69797,
+            "end": 268.69797,
+            "text": "So you will get to see Python 3.11 in this way.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 88,
+            "start": 268.69797,
+            "end": 270.69797,
+            "text": "I will zoom in a little bit.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 89,
+            "start": 270.69797,
+            "end": 275.69797,
+            "text": "If I write import pandas, I won't get the error.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 90,
+            "start": 275.69797,
+            "end": 280.19797,
+            "text": "But if I write import sklearn, I will get the error.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 91,
+            "start": 280.19797,
+            "end": 283.19797,
+            "text": "Module not found error, no module named sklearn.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 92,
+            "start": 283.19797,
+            "end": 286.19797,
+            "text": "This is because this module was not present in my computer.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 93,
+            "start": 286.19797,
+            "end": 291.19797,
+            "text": "Don't worry, you won't understand what is being written.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 94,
+            "start": 291.19797,
+            "end": 293.19797,
+            "text": "I am just telling you for your understanding",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 95,
+            "start": 293.19797,
+            "end": 295.19797,
+            "text": "how modules are grabbed.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 96,
+            "start": 295.19797,
+            "end": 298.19797,
+            "text": "I will exit Python's Rappel.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 97,
+            "start": 298.19797,
+            "end": 303.69797,
+            "text": "Now if I want to install sklearn, I will write pip3 install scikit-learn",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 98,
+            "start": 303.69797,
+            "end": 308.19797,
+            "text": "Now when I use the package, I will write sklearn but I will install it with the name of scikit-learn",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 99,
+            "start": 308.19797,
+            "end": 311.69797,
+            "text": "So you can see that it is being installed and it is being installed at a very good speed",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 100,
+            "start": 311.69797,
+            "end": 316.19794,
+            "text": "And now if I write python3 import sklearn, then my work will be done",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 101,
+            "start": 316.19794,
+            "end": 319.69794,
+            "text": "Now it is installing some dependencies which may take more time",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 102,
+            "start": 319.69794,
+            "end": 321.69794,
+            "text": "sklearn is a library of machine learning",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 103,
+            "start": 321.69794,
+            "end": 324.19794,
+            "text": "Are we using it now? Not just yet",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 104,
+            "start": 324.19797,
+            "end": 327.01797,
+            "text": "so if I write here, scale learn",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 105,
+            "start": 327.01797,
+            "end": 328.59796,
+            "text": "then you will get to see here",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 106,
+            "start": 328.59796,
+            "end": 330.19797,
+            "text": "machine learning library in python",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 107,
+            "start": 330.19797,
+            "end": 331.81796,
+            "text": "we will do everything",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 108,
+            "start": 331.81796,
+            "end": 332.75797,
+            "text": "we will make a blast",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 109,
+            "start": 332.75797,
+            "end": 333.59796,
+            "text": "don't worry",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 110,
+            "start": 333.59796,
+            "end": 335.25797,
+            "text": "now many people are commenting to me",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 111,
+            "start": 335.25797,
+            "end": 336.75797,
+            "text": "that it is going very slow",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 112,
+            "start": 336.75797,
+            "end": 338.37796,
+            "text": "we know all these things",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 113,
+            "start": 338.37796,
+            "end": 339.81796,
+            "text": "I meet them after a few days",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 114,
+            "start": 339.81796,
+            "end": 341.69797,
+            "text": "and when the difficulty level increases a little",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 115,
+            "start": 341.69797,
+            "end": 343.01794,
+            "text": "and there will be an understanding",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 116,
+            "start": 343.01794,
+            "end": 344.09796,
+            "text": "this is the guarantee",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 117,
+            "start": 344.09796,
+            "end": 345.89795,
+            "text": "you follow me step by step all day",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 118,
+            "start": 345.89795,
+            "end": 347.998,
+            "text": "here I want to show you",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 119,
+            "start": 347.998,
+            "end": 350.61798,
+            "text": "as soon as it will be installed",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 120,
+            "start": 350.61798,
+            "end": 353.07797,
+            "text": "and as soon as I write python 3",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 121,
+            "start": 353.07797,
+            "end": 355.07794,
+            "text": "I want to show you import sklearn",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 122,
+            "start": 355.07794,
+            "end": 359.87796,
+            "text": "that the import sklearn will work here",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 123,
+            "start": 359.87796,
+            "end": 361.87796,
+            "text": "see, I will import sklearn and it will work",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 124,
+            "start": 361.87796,
+            "end": 362.87796,
+            "text": "error will not come",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 125,
+            "start": 362.87796,
+            "end": 364.87796,
+            "text": "so I will exit it here",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 126,
+            "start": 364.87796,
+            "end": 369.37796,
+            "text": "now this thing that we are able to see by writing python3",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 127,
+            "start": 369.37796,
+            "end": 370.37796,
+            "text": "this is rappel",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 128,
+            "start": 370.37796,
+            "end": 371.37796,
+            "text": "this is R-E-P-L",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 129,
+            "start": 371.37796,
+            "end": 385.41592,
+            "text": "R means read evaluate print loop ok we will not use it we will write proper programs and we will execute it by writing python scripts And for this I am using replate Can you do it without replate",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 130,
+            "start": 385.41592,
+            "end": 390.51593,
+            "text": "Absolutely it's possible but I am using replate because it is very convenient.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 131,
+            "start": 390.51593,
+            "end": 396.9359,
+            "text": "So I will make a file named main.py and I will take its output console here.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 132,
+            "start": 396.9359,
+            "end": 400.97592,
+            "text": "As you can see, as soon as I drag it and leave it here, I will get to see the output.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 133,
+            "start": 400.97592,
+            "end": 405.31592,
+            "text": "You will also get to see my video here which will be super convenient for you.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 134,
+            "start": 405.31592,
+            "end": 408.25592,
+            "text": "So in main.py, I will simply write here",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 135,
+            "start": 408.25592,
+            "end": 410.1559,
+            "text": "I will write here import pandas",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 136,
+            "start": 410.1559,
+            "end": 412.03592,
+            "text": "And the best thing about the replet is",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 137,
+            "start": 412.03592,
+            "end": 413.23593,
+            "text": "As soon as I run it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 138,
+            "start": 413.23593,
+            "end": 415.4359,
+            "text": "It will detect that there is no pandas",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 139,
+            "start": 415.4359,
+            "end": 417.37592,
+            "text": "It will automatically install it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 140,
+            "start": 417.37592,
+            "end": 419.6559,
+            "text": "So don't be confused that why there is no error",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 141,
+            "start": 419.6559,
+            "end": 422.07593,
+            "text": "There is no error because replet",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 142,
+            "start": 422.07593,
+            "end": 424.91592,
+            "text": "For your convenience, it has started installing it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 143,
+            "start": 424.91592,
+            "end": 428.35593,
+            "text": "Replet wants you to be convenient when you are programming",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 144,
+            "start": 428.35593,
+            "end": 430.13593,
+            "text": "But it is important for you to get concepts",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 145,
+            "start": 430.13593,
+            "end": 432.37592,
+            "text": "If you run here, you will get to see the error",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 146,
+            "start": 432.37592,
+            "end": 433.79593,
+            "text": "As I showed you",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 147,
+            "start": 433.79593,
+            "end": 438.05594,
+            "text": "but in the applet, it has started automatically installing pandas for me",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 148,
+            "start": 438.05594,
+            "end": 441.4959,
+            "text": "because the applet knows that pandas has been imported",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 149,
+            "start": 441.4959,
+            "end": 443.69592,
+            "text": "so definitely I want to use pandas",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 150,
+            "start": 443.69592,
+            "end": 446.09592,
+            "text": "so why not install it automatically",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 151,
+            "start": 446.09592,
+            "end": 448.69592,
+            "text": "which is a very good thing about the applet",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 152,
+            "start": 448.69592,
+            "end": 451.39594,
+            "text": "so they have installed pandas in python",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 153,
+            "start": 451.39594,
+            "end": 454.4959,
+            "text": "now let's write print high",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 154,
+            "start": 454.4959,
+            "end": 455.69592,
+            "text": "I will write it like this",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 155,
+            "start": 455.69592,
+            "end": 456.89594,
+            "text": "and now I will run it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 156,
+            "start": 456.89594,
+            "end": 460.69592,
+            "text": "it has been installed because I can see pandas high here",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 157,
+            "start": 460.69592,
+            "end": 462.69592,
+            "text": "so this is the feature of the applet",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 158,
+            "start": 462.69592,
+            "end": 467.9959,
+            "text": "Now for your convenience, I have written in the text that module is like a code library",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 159,
+            "start": 467.9959,
+            "end": 471.9959,
+            "text": "which someone else has written and you can bring it in your program by using import keyword.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 160,
+            "start": 471.9959,
+            "end": 473.9959,
+            "text": "I will tell you more about this.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 161,
+            "start": 473.9959,
+            "end": 476.69592,
+            "text": "Built-in modules and external modules are two types of modules.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 162,
+            "start": 476.69592,
+            "end": 479.9959,
+            "text": "Built-in modules are those which are shipped with Python programming language.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 163,
+            "start": 479.9959,
+            "end": 486.69592,
+            "text": "So let's write built-in modules in Python and see which modules are built-in in Python.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 164,
+            "start": 486.69592,
+            "end": 489.4959,
+            "text": "Which modules are there which I don't need to install again and again.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 165,
+            "start": 489.4959,
+            "end": 492.19592,
+            "text": "See here the list of all those modules has come.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 166,
+            "start": 492.19592,
+            "end": 495.33594,
+            "text": "you can see here that there is a module named as hashlib",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 167,
+            "start": 495.33594,
+            "end": 497.9359,
+            "text": "let's use it, let's import it as hashlib",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 168,
+            "start": 497.9359,
+            "end": 500.83594,
+            "text": "and let's see that when I import it as hashlib",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 169,
+            "start": 500.83594,
+            "end": 502.4359,
+            "text": "then will it be installed",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 170,
+            "start": 502.4359,
+            "end": 504.31592,
+            "text": "so as you can see I have run it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 171,
+            "start": 504.31592,
+            "end": 507.01593,
+            "text": "I am running it and you can see that it is not installed",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 172,
+            "start": 507.01593,
+            "end": 508.19592,
+            "text": "it came by writing simple hi",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 173,
+            "start": 508.19592,
+            "end": 511.81592,
+            "text": "but on the other hand if I write here import tensorflow",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 174,
+            "start": 511.81592,
+            "end": 515.45593,
+            "text": "I will show you that if I write tensorflow then it will start installing",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 175,
+            "start": 515.45593,
+            "end": 519.39594,
+            "text": "you can see here that it has started installing tensorflow",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 176,
+            "start": 519.39594,
+            "end": 522.59595,
+            "text": "because tensorflow is not a built-in module, it is an external module",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 177,
+            "start": 522.59595,
+            "end": 526.47595,
+            "text": "which needs to be downloaded from the internet and brought, that's why it is being brought",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 178,
+            "start": 526.47595,
+            "end": 528.8759,
+            "text": "so external modules have to be brought",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 179,
+            "start": 528.8759,
+            "end": 531.23596,
+            "text": "like your household items which are finished in the house",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 180,
+            "start": 531.23596,
+            "end": 534.0759,
+            "text": "you have to bring it daily, you have to bring milk daily",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 181,
+            "start": 534.0759,
+            "end": 536.4359,
+            "text": "but you don't have to bring the plate daily because it is in your house",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 182,
+            "start": 536.4359,
+            "end": 539.59595,
+            "text": "so plate is a built-in module and the milk you bring daily from outside",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 183,
+            "start": 539.59595,
+            "end": 541.6359,
+            "text": "that is an external module",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 184,
+            "start": 541.6359,
+            "end": 542.71594,
+            "text": "it is fun",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 185,
+            "start": 542.71594,
+            "end": 545.5159,
+            "text": "see here how to use the pip command",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 186,
+            "start": 545.5159,
+            "end": 547.5559,
+            "text": "I have told you that pip install pandas",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 187,
+            "start": 547.5559,
+            "end": 550.71594,
+            "text": "You can use this button to copy the code.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 188,
+            "start": 550.71594,
+            "end": 552.6359,
+            "text": "So whatever code I am writing here,",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 189,
+            "start": 552.6359,
+            "end": 556.23596,
+            "text": "you copy something like this and then paste it like this.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 190,
+            "start": 556.23596,
+            "end": 558.7959,
+            "text": "Okay? And you will be able to run it.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 191,
+            "start": 558.7959,
+            "end": 560.1159,
+            "text": "So what happens in Pandas?",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 192,
+            "start": 560.1159,
+            "end": 561.83594,
+            "text": "There is a module called Pandas,",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 193,
+            "start": 561.83594,
+            "end": 563.5559,
+            "text": "which has the read CSV function.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 194,
+            "start": 563.5559,
+            "end": 565.4359,
+            "text": "CSV is a file like Excel.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 195,
+            "start": 565.4359,
+            "end": 577.5339,
+            "text": "You can read it But don get into this now I am just telling you how this works I will get you to read all the excel in detail in the coming time so don worry it your fault",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 196,
+            "start": 577.5339,
+            "end": 580.5339,
+            "text": "now many people are asking which python tutorial should I follow",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 197,
+            "start": 580.5339,
+            "end": 583.5339,
+            "text": "always follow the latest videos",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 198,
+            "start": 583.5339,
+            "end": 586.5339,
+            "text": "there is a lot of hype in the latest videos",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 199,
+            "start": 586.5339,
+            "end": 589.5339,
+            "text": "if you are watching the latest video then follow it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 200,
+            "start": 589.5339,
+            "end": 592.5339,
+            "text": "and many people are asking which version of python should I use",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 201,
+            "start": 592.5339,
+            "end": 597.0339,
+            "text": "you can use that, if you come on replit then you don't need to take tension of that thing",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 202,
+            "start": 597.0339,
+            "end": 602.83386,
+            "text": "and let me tell you as long as it's python 3, python 3.7, 3.11, 3.8",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 203,
+            "start": 602.83386,
+            "end": 606.63385,
+            "text": "there won't be much difference in them, your programs will work",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 204,
+            "start": 606.63385,
+            "end": 611.5339,
+            "text": "yes but if python 4 or python 5 comes then it can be a major upgrade",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 205,
+            "start": 611.5339,
+            "end": 616.2339,
+            "text": "it can be, there can't be guarantee that some things will remain same in python 4",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 206,
+            "start": 616.2339,
+            "end": 618.13385,
+            "text": "so that thing will be something to see",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 207,
+            "start": 618.13385,
+            "end": 622.0339,
+            "text": "but don't take tension of this thing that which python you have to use",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 208,
+            "start": 622.0339,
+            "end": 626.0339,
+            "text": "if I am looking at python 3.11 tutorial, then I can use 3.12",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 209,
+            "start": 626.0339,
+            "end": 630.5339,
+            "text": "absolutely yes you can see, basics are going to be same",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 210,
+            "start": 630.5339,
+            "end": 634.7939,
+            "text": "now the way our terminal is, in the same way shell is in the replit",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 211,
+            "start": 634.7939,
+            "end": 638.8739,
+            "text": "so if you go to shell and write python, then the same thing will open",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 212,
+            "start": 638.8739,
+            "end": 641.5339,
+            "text": "python 3.8.12 is installed in it",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 213,
+            "start": 641.5339,
+            "end": 644.83386,
+            "text": "so if I write print hello",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 214,
+            "start": 644.83386,
+            "end": 649.63385,
+            "text": "ok, w does not come in hello, I know the spelling of hello",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 215,
+            "start": 649.63385,
+            "end": 652.1139,
+            "text": "I'll enter and see hello is written here.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 216,
+            "start": 652.1139,
+            "end": 654.81384,
+            "text": "So you get this terminal here.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 217,
+            "start": 654.81384,
+            "end": 657.63385,
+            "text": "And your ID is built in the browser.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 218,
+            "start": 657.63385,
+            "end": 658.9139,
+            "text": "So it's a little easier.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 219,
+            "start": 658.9139,
+            "end": 661.77386,
+            "text": "I'll come here and see you below.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 220,
+            "start": 661.77386,
+            "end": 665.2539,
+            "text": "You'll be floated in this window.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 221,
+            "start": 665.2539,
+            "end": 668.7539,
+            "text": "And then you'll see the text tutorial written by me.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 222,
+            "start": 668.7539,
+            "end": 670.19385,
+            "text": "I've written it with a lot of effort.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 223,
+            "start": 670.19385,
+            "end": 671.6139,
+            "text": "So don't skip it.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 224,
+            "start": 671.6139,
+            "end": 672.7539,
+            "text": "It's okay if you do it by mistake.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 225,
+            "start": 672.7539,
+            "end": 675.45386,
+            "text": "So you're going to have a great learning experience.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 226,
+            "start": 675.45386,
+            "end": 683.45386,
+            "text": "In our first tutorial on Python, we crossed almost 3 lakh views in 24 hours.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 227,
+            "start": 683.45386,
+            "end": 688.45386,
+            "text": "This video was trending a lot, so you should definitely access it.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 228,
+            "start": 688.45386,
+            "end": 692.45386,
+            "text": "Click here to bookmark the playlist, and click here to save the playlist.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 229,
+            "start": 692.45386,
+            "end": 694.45386,
+            "text": "You will enjoy it a lot.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 230,
+            "start": 694.45386,
+            "end": 696.45386,
+            "text": "Python is a very amazing programming language.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 231,
+            "start": 696.45386,
+            "end": 701.45386,
+            "text": "YouTube uses Python, Python uses Instagram, Python uses Facebook.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 232,
+            "start": 701.45386,
+            "end": 703.8539,
+            "text": "The question is who uses Python?",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 233,
+            "start": 703.8539,
+            "end": 706.0539,
+            "text": "In fact, the question is who doesn't use Python?",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 234,
+            "start": 706.0539,
+            "end": 708.8539,
+            "text": "Python is such a great and versatile language",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 235,
+            "start": 708.8539,
+            "end": 713.0539,
+            "text": "that almost all the big companies use Python.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 236,
+            "start": 713.0539,
+            "end": 715.2539,
+            "text": "Now, it is clear to us why we are doing programming.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 237,
+            "start": 715.2539,
+            "end": 718.6539,
+            "text": "Because we humans do some good things",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 238,
+            "start": 718.6539,
+            "end": 721.1539,
+            "text": "and as computers, computers do some good things.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 239,
+            "start": 721.1539,
+            "end": 723.2539,
+            "text": "So we want to get the work done by the computer",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 240,
+            "start": 723.2539,
+            "end": 724.45386,
+            "text": "in which the computer is good",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 241,
+            "start": 724.45386,
+            "end": 728.7539,
+            "text": "and in which we are doing the work that is good in our everyday life.",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 242,
+            "start": 728.7539,
+            "end": 731.7539,
+            "text": "So that's why we use Python programming language",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 243,
+            "start": 731.7539,
+            "end": 733.43384,
+            "text": "Because it's very easy",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 244,
+            "start": 733.43384,
+            "end": 735.0339,
+            "text": "I will definitely meet you in day 4",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 245,
+            "start": 735.0339,
+            "end": 736.71387,
+            "text": "That's all for now guys",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 246,
+            "start": 736.71387,
+            "end": 739.1139,
+            "text": "Thank you so much guys for watching this video",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 247,
+            "start": 739.1139,
+            "end": 742.07385,
+            "text": "And I will see you next time",
+            "lecture_number": 3
+        },
+        {
+            "segment_id": 248,
+            "start": 758.7539,
+            "end": 759.3739,
+            "text": "you",
+            "lecture_number": 3
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+ this is a video of python learning course. here are video subtitle chunks containing video segment_id,start,end in seconds and text at that time:
+{"segment_id":{"644":15,"645":16,"643":14},"start":{"644":62.579998,"645":63.579998,"643":61.079998},"end":{"644":63.579998,"645":66.88,"643":62.579998},"text":{"644":"What is a function?","645":"A function is basically used to perform some task.","643":"Print is a function."}}
+--------------------------------------------
+"what is function"
+user asked this question related to the video chunks, you have to answer where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. if user asks unrelated qusetion, tell him that you can only answer qusetions related to this course
